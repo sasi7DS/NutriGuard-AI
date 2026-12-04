@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+min_tag_prob,0.4245
+unit_prob,0.4011
+above_p95,0.3841
+crop,0.2661
+line_no,0.2213
+form,0.2041
+log_amount,0.1972
+log_dose_ratio,0.1904
+line_chars,0.1843
+amount_prob,0.1741
+name_match_score,0.1736
+ocr_conf,0.1533
+n_flags,0.1122
+name_prob,0.0951
+unit_std,0.0787

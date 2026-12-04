@@ -1,0 +1,16 @@
+form,split,images,annotated,no_panel,one_box,two_plus,median_box_share
+gummies,test,10,10,0,10,0,0.14775
+gummies,train,40,40,0,40,0,0.19345
+gummies,val,10,10,0,10,0,0.16795
+liquids,test,10,10,0,10,0,0.21150000000000002
+liquids,train,40,40,0,37,3,0.21189999999999998
+liquids,val,10,10,0,10,0,0.14595
+powders,test,10,10,0,10,0,0.12575
+powders,train,40,40,0,40,0,0.13395
+powders,val,10,10,0,10,0,0.13405
+softgels,test,10,10,0,10,0,0.21250000000000002
+softgels,train,40,40,0,38,2,0.1678
+softgels,val,10,10,0,10,0,0.2012
+tablets,test,10,10,0,9,1,0.1767
+tablets,train,40,40,0,37,3,0.1894
+tablets,val,10,10,0,8,2,0.22895

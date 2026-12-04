@@ -1,0 +1,137 @@
+# NutriGuard AI settings. Change values here, not inside notebooks.
+project:
+  name: NutriGuard AI
+  seed: 42
+  due_date: 2026-11-06
+
+data:
+  forms: [tablets, powders, liquids, softgels, gummies]
+  labels_per_form: 600
+  state_to_form:
+    "Tablet or Pill": tablets
+    "Powder": powders
+    "Liquid": liquids
+    "Softgel Capsule": softgels
+    "Gummy or Jelly": gummies
+  split: {train: 0.70, val: 0.15, test: 0.15}   # by brand, product groups kept together
+  truth_audit_size: 50
+  annotation_per_form: 60
+
+images:
+  pdf_url: "https://api.ods.od.nih.gov/dsld/s3/pdf/{id}.pdf"
+  dpi: 150
+  pause_seconds: 0.5
+  connect_timeout: 10
+  read_timeout: 30
+  retries: 2
+  workers: 4                   # downloads at the same time
+  rerender:                    # Step 4: render each label at the PDF's own resolution (see 04 notebook, section 2)
+    max_dpi: 600
+    max_long_side: 4000        # pixels; bigger images make OCR very slow
+    vector_long_side: 3000     # target size for labels stored as vector text (sharp at any size)
+
+ocr:
+  languages: [en]
+  min_long_side: 2000          # small images are enlarged to this long side before OCR (0 = never)
+  crop_min_long_side: 1600     # Step 8: panel crops are enlarged to at least this long side
+  sideways_share: 0.5          # Step 8: if at least half the words are boxed tall-and-narrow, try the crop rotated 90/270
+  crops_train_per_form: 120    # Step 8: training labels per form to OCR for the tagger (val and test: all labels)
+
+annotation:                    # Step 5: panel boxes for the YOLOv8n detector
+  per_split: {train: 40, val: 10, test: 10}   # images per form in each frozen split (60 per form, 300 in total)
+  class_names: [panel]         # one class: the Supplement Facts / Nutrition Facts panel
+  min_box_share: 0.005         # a box smaller than 0.5% of the image is treated as a mistake
+
+m1_quality:                    # Step 6: image quality CNN (patch-based, trained from scratch)
+  long_side: 1024              # every image is scaled to this long side first, so damage strength means the same everywhere
+  patch_size: 128
+  patches_per_image: 6         # most text-rich patches per image; the image score is their average
+  damage:                      # 'not usable' strength ranges (at long side 1024)
+    blur: [2.5, 5.0]           # Gaussian blur sigma, pixels
+    motion_blur: [13, 31]      # motion streak length, pixels
+    dark: [0.03, 0.10]         # brightness multiplier (plus the sensor noise a dark photo always has)
+    washed_out: [0.86, 0.96]   # share of white mixed in (glare)
+    low_resolution: [4, 7]     # shrink factor before enlarging back
+    noise: [50, 80]            # Gaussian noise sigma, grey levels
+  mild:                        # harmless changes a 'usable' photo can still have
+    blur: 0.8
+    brightness: [0.75, 1.25]
+    noise: 6
+    jpeg_quality: [55, 95]
+  epochs: 20
+  batch_size: 64
+  learning_rate: 0.001
+  patience: 4
+
+m2_panel:                      # Step 7: YOLOv8n panel detector
+  weights: yolov8n.pt          # pre-trained on COCO; fine-tuned on the 200 annotated training images
+  imgsz: 640
+  epochs: 40
+  batch: 8
+  patience: 12
+  conf: 0.25                   # boxes below this confidence are dropped
+  max_panels: 4                # a label has at most a few panels; more boxes are noise
+  crop_margin: 0.02            # extra border around each crop (share of image size), so edge text is not cut
+
+m3_tagger:                     # Step 9: BiLSTM tagger
+  word_dim: 100
+  hidden: 128                  # LSTM units per direction
+  dropout: 0.3
+  entity_weight: 3.0           # loss weight of entity tags vs O (O is about 90% of tokens)
+  learning_rate: 0.002
+  batch_size: 64
+  epochs: 30
+  patience: 5                  # early stopping on validation entity F1
+
+m4_recommender:                # Step 12: similar products (cosine baseline vs denoising autoencoder)
+  min_df: 3                    # an ingredient needs at least 3 training products to get a column
+  dose_weight: 0.5             # dose factor 1 + 0.5 x tanh(log10(amount / reference median)): 0.5x to 1.5x
+  hidden: 256
+  latent: 64                   # length of the product code
+  dropout: 0.2
+  drop_prob: 0.3               # training damage: each ingredient dropped with this probability (missed lines)
+  dose_jitter: 0.2             # training damage: weights multiplied by exp(0.2 x normal noise)
+  learning_rate: 0.001
+  batch_size: 128
+  epochs: 300
+  patience: 20                 # early stopping on validation loss
+  top_k: 5                     # products shown
+  alpha_grid: [0.0, 0.25, 0.5, 0.75, 1.0]   # hybrid weight of cosine, chosen on validation
+
+genai:                         # Step 13: plain-language summary (local LLM via Ollama + guardrails; template fallback)
+  ollama_url: http://localhost:11434
+  model: llama3.2:3b           # free, runs on a laptop CPU (about 2 GB)
+  temperature: 0               # same input -> same summary (repeatable, easier to check)
+  seed: 42
+  max_tokens: 220              # a 3-5 sentence summary
+  timeout_seconds: 120
+  max_items_named: 5           # items to check named in the summary (most important first); the rest are counted
+  eval_labels_per_form: 20     # test labels per form summarised by the LLM (100 in total, about 20-30 minutes)
+
+api:                           # Step 14: database + REST API
+  eval_labels_per_form: 5      # test photos per form sent through /analyze in notebook 14 (25 in total, about 8-10 minutes)
+
+value:                         # Step 15: business value. Illustrative assumptions from the charter (no timing study was run)
+  manual_minutes_per_label: 4      # typing a whole label by hand (charter: about 4 min, about Rs 10 per label)
+  rupees_per_minute: 2.5           # data-entry cost (charter)
+  labels_per_month: 2000           # a mid-size online retailer (charter)
+  review_seconds_per_item: 15      # checking one flagged value against the photo (approve or correct)
+  overhead_seconds_per_label: 30   # opening the report and scanning the photo for rows the system missed
+
+baseline:
+  labels_per_form: 30          # test labels per form for the OCR + regex baseline (150 in total)
+
+acceptance_criteria:          # fixed before training (see docs/00_project_charter.md)
+  m1_quality_recall_not_usable: 0.95
+  m1_quality_precision_guardrail: 0.80
+  m2_panel_mean_iou: 0.80
+  ocr_amount_recall: 0.85
+  m3_tagger_f1_margin_over_baseline: 0.05
+  m5_review_recall_wrong_values: 0.90
+  m5_review_rate_max: 0.25
+  rules_planted_unit_errors_caught: 0.95
+  genai_faithfulness: 0.95
+  api_seconds_per_label: 10
+
+costs:
+  missed_error_vs_review: 20   # a wrong value passed as correct costs 20x a needless review

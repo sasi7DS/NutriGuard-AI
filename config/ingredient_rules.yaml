@@ -1,0 +1,25 @@
+# Fixed rules. Dose ranges are NOT here: they are computed from the training split.
+unit_synonyms:                 # every spelling seen in DSLD records or on labels -> one standard unit
+  ng: [ng, nanogram, nanograms]
+  mcg: [mcg, µg, μg, ug, microgram, micrograms, "microgram(s)", "mcg dfe", "mcg rae", "mcg nfe"]
+  mg: [mg, mgs, milligram, milligrams, "milligram(s)", "mg nfe", "mg ate", "mg dfe", "mg ne", "mg rae",
+       "mg at", "mg a-tocopherol", "mg {alpha}-te", "mg alpha-te"]
+  g: [g, gm, gram, grams, "gram(s)"]
+  kcal: [kcal, "kcal(s)", calorie, calories, "calorie(s)", "{calories}", cal]
+  kJ: [kj, kilojoule, kilojoules]
+  IU: [iu, ui, "international unit", "international units", "i.u."]
+  CFU: [cfu, "colony forming units", "billion cfu", "cfu(s)"]
+  mL: [ml, milliliter, milliliters, "milliliter(s)", "millilitre(s)"]
+to_mg: {ng: 0.000001, mcg: 0.001, mg: 1.0, g: 1000.0}
+not_present_units: [NP, "Not Present", "not present", None, none, "q.s."]   # amount not printed on the label (common inside blends)
+activity_units: [HUT, CU, LU, DU, GDU, ALU, HCU, FIP, DP, SKB, SPU, MCU, INVU, "Lac.U.", AG, PU, USP, FCC]   # enzyme activity units: a real amount, compared only with the same unit
+measure_units: ["%", "teaspoon(s)", "grain(s)", "capsule(s)", "fl. oz.", cc]   # household measures and %: kept, never converted
+unit_qualifiers: [DFE, RAE, NE, NFE, ATE]   # vitamin unit types kept as a note, e.g. 'mcg DFE' -> mcg + DFE
+generic_groups: [blend, "proprietary blend", other, header, "", none, tbd, "non-nutrient/non-botanical"]   # ingredientGroup values too vague to use as a name
+mandatory_review_flags:        # always sent to a person; the ML gate cannot override
+  - ingredient not in reference
+  - amount missing
+  - unit missing
+  - possible mg/mcg mix-up
+  - far above upper limit       # > 10 x the adult safe upper limit (UL): almost surely a reading error
+dose_margin: 2.0               # flag below p5/2 or above p95*2

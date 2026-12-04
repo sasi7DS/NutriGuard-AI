@@ -1,0 +1,8 @@
+stage,median_seconds,mean_seconds,share_of_time
+quality,0.28,0.3,0.007
+panel,0.35,0.39,0.01
+ocr_and_tagger,26.77,39.67,0.976
+rules_and_review,0.17,0.24,0.006
+summary,0.01,0.01,0.0
+similar,0.02,0.02,0.0
+TOTAL per label (request),27.81,40.96,1.0

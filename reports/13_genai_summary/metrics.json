@@ -1,0 +1,21 @@
+{
+  "llm_available": true,
+  "model": "llama3.2:3b",
+  "labels_per_sample": 100,
+  "guardrail_false_alarm_rate": 0.0,
+  "planted_caught": {
+    "planted error caught: wrong number": 0.9922,
+    "planted error caught: invented ingredient": 1.0,
+    "planted error caught: advice": 1.0
+  },
+  "llm_faithfulness": 0.9,
+  "llm_faithfulness_ci": "0.826-0.945",
+  "llm_no_advice": 1.0,
+  "llm_disclaimer_raw": 0.88,
+  "llm_share_shown": 0.9,
+  "median_seconds": 11.2,
+  "sample_a_v1": 0.83,
+  "sample_a_v2": 0.98,
+  "pass_llm_alone": false,
+  "pass_system": true
+}

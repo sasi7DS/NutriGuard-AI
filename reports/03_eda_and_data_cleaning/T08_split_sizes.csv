@@ -1,0 +1,4 @@
+split,labels,brands,pct
+train,2100,705,70.0
+val,450,124,15.0
+test,450,148,15.0

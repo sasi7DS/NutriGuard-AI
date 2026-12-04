@@ -1,0 +1,4 @@
+size_band,labels,true_rows,correct,read,item_recall,amount_recall
+< 1000 px,7,24,2,8,0.083,0.333
+1000-2000 px,44,333,92,149,0.276,0.447
+>= 2000 px,99,1276,741,943,0.581,0.739

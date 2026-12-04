@@ -1,0 +1,5 @@
+metric,value,ci_low,ci_high
+item_f1,0.582,0.514,0.64
+item_recall,0.511,0.436,0.575
+item_precision,0.677,0.62,0.726
+amount_recall,0.674,0.605,0.733

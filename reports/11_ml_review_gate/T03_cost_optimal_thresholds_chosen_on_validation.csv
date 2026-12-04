@@ -1,0 +1,4 @@
+gate,threshold
+LightGBM (M5),0.05
+Logistic regression,0.08
+Low confidence (1 - min confidence),0.01

@@ -1,0 +1,13 @@
+source,model,p5_headline,headline_ci,p5_type,type_ci,queries_with_recs
+clean,Random,0.135,0.107-0.164,0.248,0.227-0.270,1.0
+clean,Cosine (baseline),0.756,0.703-0.806,0.535,0.501-0.568,0.989
+clean,Autoencoder (latent code),0.68,0.626-0.734,0.606,0.575-0.639,0.998
+clean,Autoencoder (rebuilt composition),0.715,0.664-0.765,0.542,0.509-0.576,0.998
+clean,"Hybrid (M4: recon, alpha 0.75)",0.758,0.707-0.808,0.542,0.509-0.576,0.998
+clean,Ceiling (best possible),0.919,,,,
+ocr,Random,0.135,0.107-0.164,0.248,0.227-0.270,1.0
+ocr,Cosine (baseline),0.523,0.460-0.586,0.387,0.353-0.424,0.771
+ocr,Autoencoder (latent code),0.486,0.422-0.546,0.425,0.388-0.463,0.787
+ocr,Autoencoder (rebuilt composition),0.506,0.442-0.571,0.407,0.373-0.443,0.787
+ocr,"Hybrid (M4: recon, alpha 0.75)",0.526,0.463-0.589,0.4,0.366-0.437,0.787
+ocr,Ceiling (best possible),0.919,,,,

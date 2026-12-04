@@ -1,0 +1,34 @@
+{
+  "criteria_met": 5,
+  "criteria_total": 10,
+  "not_met": [
+    "OCR (EasyOCR on crops)",
+    "M5 LightGBM review gate",
+    "M4 recommender",
+    "Gen AI summary (LLM alone)",
+    "API"
+  ],
+  "true_rows_test": 4503,
+  "read_correctly_share": 0.6353542083055741,
+  "missed_share": 0.36464579169442596,
+  "wrong_caught_share": 0.9388646288209607,
+  "slips_per_100_labels": 6.222222222222222,
+  "minutes_by_hand": 4.0,
+  "minutes_with_nutriguard": 3.13,
+  "rupees_saved_per_month": 4354,
+  "value_assumptions": {
+    "manual_minutes_per_label": 4,
+    "rupees_per_minute": 2.5,
+    "labels_per_month": 2000,
+    "review_seconds_per_item": 15,
+    "overhead_seconds_per_label": 30
+  },
+  "live_check": {
+    "health_seconds": 0.1,
+    "similar_seconds": 0.09,
+    "url": "http://18.140.254.23",
+    "database_ok": true,
+    "models_loaded": 7,
+    "similar_status": 200
+  }
+}

@@ -1,0 +1,4 @@
+split,images,patches,patch_size
+train,2100,12600,128
+val,450,2700,128
+test,450,2700,128

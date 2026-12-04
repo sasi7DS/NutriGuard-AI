@@ -1,0 +1,24 @@
+# Server packages for the Docker image (Step 14b). Same versions as the laptop .venv that produced every result,
+# so the deployed API gives the same answers. PyTorch (CPU build) is installed separately in the Dockerfile.
+# Notebook-only packages (shap, ipykernel, openpyxl, pymupdf, openai) are left out to keep the image smaller.
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+scikit-image==0.26.0
+lightgbm==4.7.0
+joblib==1.6.0
+pillow==13.0.0
+matplotlib==3.11.2
+ultralytics==8.4.203
+easyocr==1.7.2
+rapidfuzz==3.14.6
+pyyaml==6.0.3
+requests==2.34.2
+sqlalchemy==2.1.8
+psycopg2-binary==2.9.13
+fastapi==0.162.0
+pydantic==2.14.3
+uvicorn[standard]==0.54.0
+python-multipart==0.0.33
+python-dotenv==1.2.4

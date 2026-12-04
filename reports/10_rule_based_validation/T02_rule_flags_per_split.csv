@@ -1,0 +1,10 @@
+rule_flags,val,test
+(no flag),2407,2539
+ingredient not in reference,531,419
+dose too low,188,247
+dose too high,100,74
+possible mg/mcg mix-up,62,46
+above safe upper limit,49,46
+no reference for this unit,10,5
+far above upper limit,4,4
+unit missing,0,1

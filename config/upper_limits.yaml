@@ -1,0 +1,31 @@
+# Tolerable Upper Intake Levels (UL) for adults (19+ years), US National Academies DRIs, as published by the NIH
+# Office of Dietary Supplements (ods.od.nih.gov, "Nutrient Recommendations: Dietary Reference Intakes").
+# UL = the highest DAILY intake (food + supplements) likely to pose no risk of harm for almost all adults.
+# Values are per day; a label's amount is per serving, so one serving above the UL means the day is above it too.
+# amount_mg: the UL in mg.  applies_to: notes on forms the UL is defined for.
+source: "NIH ODS / National Academies Dietary Reference Intakes, Tolerable Upper Intake Levels, adults 19-50"
+far_above_factor: 10           # a single serving above 10 x UL is almost surely a reading error (mandatory review)
+limits:
+  vitamin a:  {amount_mg: 3.0,    applies_to: "preformed vitamin A only (retinol, retinyl palmitate/acetate); not beta-carotene", preformed_only: true}
+  vitamin c:  {amount_mg: 2000}
+  vitamin d:  {amount_mg: 0.1,    iu_per_mg: 40000}       # 100 mcg = 4,000 IU
+  vitamin e:  {amount_mg: 1000,   applies_to: "supplemental alpha-tocopherol, any form"}
+  niacin:     {amount_mg: 35,     applies_to: "supplements and fortified foods"}
+  vitamin b6: {amount_mg: 100}
+  folic acid: {amount_mg: 1.0,    applies_to: "folic acid from supplements and fortified foods"}
+  folate:     {amount_mg: 1.0,    applies_to: "UL refers to folic acid; labels in mcg DFE may read higher"}
+  choline:    {amount_mg: 3500}
+  boron:      {amount_mg: 20}
+  calcium:    {amount_mg: 2500,   applies_to: "ages 19-50 (2,000 mg from 51 years)"}
+  copper:     {amount_mg: 10}
+  fluoride:   {amount_mg: 10}
+  iodine:     {amount_mg: 1.1}
+  iron:       {amount_mg: 45}
+  magnesium:  {amount_mg: 350,    applies_to: "magnesium from supplements and medicines only, not food"}
+  manganese:  {amount_mg: 11}
+  molybdenum: {amount_mg: 2.0}
+  nickel:     {amount_mg: 1.0}
+  phosphorus: {amount_mg: 4000}
+  selenium:   {amount_mg: 0.4}
+  vanadium:   {amount_mg: 1.8}
+  zinc:       {amount_mg: 40}

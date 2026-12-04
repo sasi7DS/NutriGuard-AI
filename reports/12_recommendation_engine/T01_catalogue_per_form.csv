@@ -1,0 +1,6 @@
+form,products,brands,with_headline,median_ingredients,empty_vectors
+gummies,600,278,0.453,8.0,0
+liquids,600,214,0.485,5.0,9
+powders,600,294,0.572,5.0,11
+softgels,600,216,0.47,7.0,1
+tablets,600,320,0.367,8.0,1

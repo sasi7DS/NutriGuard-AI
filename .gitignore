@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/*/*.json
+data/images/*/*.jpg
+data/interim/
+models/m2_panel/
+notebooks/yolov8n.pt
+*.egg-info/
+nutriguard_deploy.zip
+*.pem
+
+# large or regenerable data (rebuilt by the notebooks)
+data/annotation/to_label/
+data/annotation/yolo/
+data/processed/quality_dataset/
+notebooks/runs/
+*.zip
+# personal study notes
+docs/NutriGuard_AI_reference_to_step3.pdf

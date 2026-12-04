@@ -1,0 +1,301 @@
+dsld_id,form,split,n_boxes,box_share,boxes,problem,image_path,brand
+316028,gummies,train,1,0.2087,0 0.84245 0.36793 0.30940 0.67458,,data/images/gummies/316028.jpg,Justified Laboratories
+273568,gummies,train,1,0.1299,0 0.65983 0.47548 0.28034 0.46337,,data/images/gummies/273568.jpg,Medterra HEMP
+265905,gummies,train,1,0.1983,0 0.84444 0.36077 0.29402 0.67458,,data/images/gummies/265905.jpg,AdvoCare
+273134,gummies,train,1,0.1624,0 0.81111 0.47415 0.25128 0.64632,,data/images/gummies/273134.jpg,Viva Naturals
+209661,gummies,train,1,0.2759,0 0.62308 0.49618 0.27863 0.99027,,data/images/gummies/209661.jpg,L'il Critters
+43205,gummies,train,1,0.0828,0 0.85470 0.41261 0.29060 0.28490,,data/images/gummies/43205.jpg,Rainbow Light
+264689,gummies,train,1,0.2715,0 0.82137 0.44267 0.35726 0.76004,,data/images/gummies/264689.jpg,Airborne
+206933,gummies,train,1,0.1931,0 0.53419 0.47646 0.27863 0.69288,,data/images/gummies/206933.jpg,NatureSmart
+72561,gummies,train,1,0.0798,0 0.63846 0.28916 0.23077 0.34597,,data/images/gummies/72561.jpg,Hero Nutritionals Slice of Life
+266481,gummies,train,1,0.2894,0 0.15556 0.50787 0.29402 0.98427,,data/images/gummies/266481.jpg,Mama Bear
+276701,gummies,train,1,0.1645,0 0.88376 0.37463 0.23248 0.70773,,data/images/gummies/276701.jpg,Hello Bello
+257180,gummies,train,1,0.2019,0 0.83932 0.35088 0.32137 0.62813,,data/images/gummies/257180.jpg,Zenwise Health
+283081,gummies,train,1,0.2538,0 0.82991 0.39658 0.34017 0.74600,,data/images/gummies/283081.jpg,Vitamatic
+313744,gummies,train,1,0.0969,0 0.83390 0.29992 0.23419 0.41396,,data/images/gummies/313744.jpg,Chapter One by Zahler
+283484,gummies,train,1,0.2374,0 0.84188 0.46182 0.31624 0.75078,,data/images/gummies/283484.jpg,Cooper Complete
+336602,gummies,train,1,0.1791,0 0.78946 0.42989 0.23419 0.76486,,data/images/gummies/336602.jpg,Swanson
+329017,gummies,train,1,0.0925,0 0.64062 0.50924 0.26522 0.34873,,data/images/gummies/329017.jpg,hhemp.co
+329294,gummies,train,1,0.1127,0 0.83305 0.62445 0.23248 0.48491,,data/images/gummies/329294.jpg,Country Farms
+206669,gummies,train,1,0.2015,0 0.85945 0.40293 0.28110 0.71673,,data/images/gummies/206669.jpg,SmartyPants
+218473,gummies,train,1,0.1574,0 0.52963 0.40623 0.28205 0.55817,,data/images/gummies/218473.jpg,Centrum
+315902,gummies,train,1,0.1938,0 0.83732 0.40893 0.26154 0.74100,,data/images/gummies/315902.jpg,Justified Laboratories
+239440,gummies,train,1,0.2141,0 0.83761 0.34378 0.32479 0.65912,,data/images/gummies/239440.jpg,Bayer One A Day
+306472,gummies,train,1,0.2753,0 0.83932 0.50294 0.27692 0.99412,,data/images/gummies/306472.jpg,LuZa Gummies
+243049,gummies,train,1,0.2325,0 0.82108 0.39092 0.32137 0.72360,,data/images/gummies/243049.jpg,GNC
+322951,gummies,train,1,0.1442,0 0.86695 0.40776 0.26610 0.54190,,data/images/gummies/322951.jpg,KAL Dinosaurs
+283096,gummies,train,1,0.2305,0 0.82308 0.36084 0.33333 0.69143,,data/images/gummies/283096.jpg,Vitamatic
+229341,gummies,train,1,0.1508,0 0.13590 0.34348 0.25470 0.59216,,data/images/gummies/229341.jpg,Oso Yummy
+313717,gummies,train,1,0.1445,0 0.86125 0.31081 0.25128 0.57514,,data/images/gummies/313717.jpg,Chapter Six
+341329,gummies,train,1,0.2238,0 0.83533 0.36768 0.32934 0.67938,,data/images/gummies/341329.jpg,Justified Laboratories
+258935,gummies,train,1,0.1615,0 0.86581 0.31686 0.26838 0.60166,,data/images/gummies/258935.jpg,SMNutrition
+329782,gummies,train,1,0.1741,0 0.16724 0.44566 0.26154 0.66573,,data/images/gummies/329782.jpg,Anatomy One
+271078,gummies,train,1,0.2854,0 0.55470 0.45875 0.45299 0.63005,,data/images/gummies/271078.jpg,Nature Made
+3321,gummies,train,1,0.0838,0 0.12926 0.45381 0.24692 0.33949,,data/images/gummies/3321.jpg,NatureSmart
+306732,gummies,train,1,0.1478,0 0.83333 0.47352 0.33333 0.44337,,data/images/gummies/306732.jpg,Nature's Truth
+331945,gummies,train,1,0.2107,0 0.84986 0.40021 0.30028 0.70183,,data/images/gummies/331945.jpg,MilaMiAmor
+318243,gummies,train,1,0.1291,0 0.81922 0.41801 0.35380 0.36490,,data/images/gummies/318243.jpg,Puritan's Pride
+308216,gummies,train,1,0.11,0 0.71453 0.35183 0.22222 0.49522,,data/images/gummies/308216.jpg,Nature's Bounty Optimal Solutions
+270967,gummies,train,1,0.3477,0 0.52992 0.50000 0.34872 0.99702,,data/images/gummies/270967.jpg,Nature Made
+54609,gummies,train,1,0.2666,0 0.60742 0.79022 0.78517 0.33949,,data/images/gummies/54609.jpg,SmartyPants
+313840,gummies,train,1,0.1971,0 0.71425 0.44105 0.22393 0.87996,,data/images/gummies/313840.jpg,Nature Made
+12574,liquids,train,1,0.2196,0 0.61254 0.27425 0.41026 0.53524,,data/images/liquids/12574.jpg,Nature's Answer
+314051,liquids,train,1,0.2105,0 0.75698 0.36097 0.33333 0.63158,,data/images/liquids/314051.jpg,Biocidin Botanicals
+11860,liquids,train,1,0.2145,0 0.59971 0.30233 0.40513 0.52954,,data/images/liquids/11860.jpg,Nature's Answer
+63451,liquids,train,2,0.106,0 0.41921 0.17706 0.21843 0.19400;0 0.13046 0.65512 0.23340 0.27252,,data/images/liquids/63451.jpg,Sundown Naturalist
+11811,liquids,train,1,0.2254,0 0.60228 0.30777 0.41709 0.54043,,data/images/liquids/11811.jpg,Nature's Answer
+19797,liquids,train,1,0.2266,0 0.82934 0.34860 0.34131 0.66381,,data/images/liquids/19797.jpg,Only Natural
+66193,liquids,train,1,0.1015,0 0.84274 0.28269 0.26325 0.38561,,data/images/liquids/66193.jpg,Natural Vitality
+317837,liquids,train,1,0.1805,0 0.76895 0.46779 0.19658 0.91813,,data/images/liquids/317837.jpg,Sunwarrior
+216942,liquids,train,1,0.1073,0 0.11771 0.25520 0.23345 0.45958,,data/images/liquids/216942.jpg,Solgar
+11840,liquids,train,1,0.2334,0 0.59373 0.29428 0.42735 0.54616,,data/images/liquids/11840.jpg,Nature's Answer
+220199,liquids,train,1,0.1447,0 0.84131 0.27021 0.31738 0.45595,,data/images/liquids/220199.jpg,Natural Factors
+11968,liquids,train,1,0.2142,0 0.64331 0.30591 0.38291 0.55944,,data/images/liquids/11968.jpg,Nature's Answer
+206285,liquids,train,2,0.156,0 0.14499 0.63048 0.26733 0.29561;0 0.55626 0.62125 0.27761 0.27714,,data/images/liquids/206285.jpg,S.S.S Company
+12654,liquids,train,1,0.2189,0 0.60313 0.26805 0.41539 0.52698,,data/images/liquids/12654.jpg,Nature's Answer
+304006,liquids,train,1,0.0544,0 0.87722 0.40108 0.24556 0.22171,,data/images/liquids/304006.jpg,Bee Magic
+45085,liquids,train,1,0.1379,0 0.52008 0.52463 0.91877 0.15011,,data/images/liquids/45085.jpg,NuNaturals
+62161,liquids,train,2,0.0836,0 0.51124 0.10043 0.17565 0.18266;0 0.88067 0.45630 0.22305 0.23095,,data/images/liquids/62161.jpg,Spring Valley
+314049,liquids,train,1,0.2061,0 0.75869 0.33761 0.34017 0.60599,,data/images/liquids/314049.jpg,Biocidin Botanicals
+11973,liquids,train,1,0.2285,0 0.60655 0.27770 0.43248 0.52841,,data/images/liquids/11973.jpg,Nature's Answer
+80177,liquids,train,1,0.0559,0 0.84786 0.21480 0.30085 0.18569,,data/images/liquids/80177.jpg,Wachters'
+243691,liquids,train,1,0.2042,0 0.85071 0.34353 0.29858 0.68407,,data/images/liquids/243691.jpg,Feel Great Vitamin Co.
+64381,liquids,train,1,0.1279,0 0.67265 0.40130 0.21709 0.58913,,data/images/liquids/64381.jpg,Natural Vitality
+12580,liquids,train,1,0.3076,0 0.64501 0.32577 0.49915 0.61622,,data/images/liquids/12580.jpg,Nature's Answer
+34821,liquids,train,1,0.2133,0 0.15346 0.51386 0.29325 0.72748,,data/images/liquids/34821.jpg,MET-Rx
+59687,liquids,train,1,0.248,0 0.72906 0.38308 0.37094 0.66863,,data/images/liquids/59687.jpg,Nature's Answer
+11885,liquids,train,1,0.218,0 0.60912 0.28028 0.38974 0.55928,,data/images/liquids/11885.jpg,Nature's Answer
+260287,liquids,train,1,0.1588,0 0.86667 0.51248 0.26667 0.59537,,data/images/liquids/260287.jpg,Advanced Nutrition by Zahler
+305867,liquids,train,1,0.0867,0 0.59060 0.38808 0.16581 0.52284,,data/images/liquids/305867.jpg,youtheory
+12618,liquids,train,1,0.2778,0 0.63647 0.28706 0.49915 0.55662,,data/images/liquids/12618.jpg,Nature's Answer
+11905,liquids,train,1,0.2859,0 0.63818 0.29713 0.48889 0.58486,,data/images/liquids/11905.jpg,Nature's Answer
+206102,liquids,train,1,0.1792,0 0.15613 0.31571 0.29744 0.60256,,data/images/liquids/206102.jpg,Life Nutrition
+9296,liquids,train,1,0.1337,0 0.56581 0.39667 0.23248 0.57512,,data/images/liquids/9296.jpg,Douglas Laboratories
+11563,liquids,train,1,0.1861,0 0.59459 0.29015 0.38461 0.48397,,data/images/liquids/11563.jpg,Nature's Answer
+11924,liquids,train,1,0.2192,0 0.59373 0.28906 0.39316 0.55761,,data/images/liquids/11924.jpg,Nature's Answer
+231537,liquids,train,1,0.3969,0 0.79914 0.50602 0.40171 0.98795,,data/images/liquids/231537.jpg,MBi Nutraceuticals
+1668,liquids,train,1,0.2052,0 0.61254 0.27345 0.39658 0.51730,,data/images/liquids/1668.jpg,Nature's Answer
+12570,liquids,train,1,0.218,0 0.59630 0.27827 0.40855 0.53358,,data/images/liquids/12570.jpg,Nature's Answer
+12708,liquids,train,1,0.2518,0 0.62536 0.28076 0.45641 0.55174,,data/images/liquids/12708.jpg,Nature's Answer
+11986,liquids,train,1,0.2181,0 0.61852 0.27713 0.42906 0.50836,,data/images/liquids/11986.jpg,Nature's Answer
+317880,liquids,train,1,0.2139,0 0.82080 0.33016 0.35840 0.59683,,data/images/liquids/317880.jpg,Vinco
+289082,powders,train,1,0.1274,0 0.84615 0.35239 0.30769 0.41408,,data/images/powders/289082.jpg,TerraVita Premium Collection
+291089,powders,train,1,0.1196,0 0.84701 0.32183 0.30598 0.39081,,data/images/powders/291089.jpg,TerraVita Premium Collection
+82872,powders,train,1,0.0979,0 0.89658 0.32921 0.20684 0.47347,,data/images/powders/82872.jpg,Cellucor
+290133,powders,train,1,0.1155,0 0.84615 0.32950 0.30769 0.37549,,data/images/powders/290133.jpg,TerraVita Premium Collection
+32939,powders,train,1,0.13,0 0.09202 0.41707 0.17949 0.72428,,data/images/powders/32939.jpg,Only Protein
+290670,powders,train,1,0.1148,0 0.84872 0.31226 0.30256 0.37932,,data/images/powders/290670.jpg,TerraVita Premium Collection
+285377,powders,train,1,0.257,0 0.81709 0.46354 0.29060 0.88424,,data/images/powders/285377.jpg,MRI Performance
+315139,powders,train,1,0.2734,0 0.82507 0.42927 0.34986 0.78158,,data/images/powders/315139.jpg,Wonder Laboratories
+276189,powders,train,1,0.1594,0 0.70171 0.41071 0.24103 0.66140,,data/images/powders/276189.jpg,EcoSafe
+337854,powders,train,1,0.1437,0 0.84929 0.40253 0.20342 0.70663,,data/images/powders/337854.jpg,Thorne
+3725,powders,train,1,0.1403,0 0.83647 0.36311 0.23932 0.58606,,data/images/powders/3725.jpg,MusclePharm
+9932,powders,train,1,0.2437,0 0.80598 0.39567 0.34017 0.71629,,data/images/powders/9932.jpg,OL Olympian Labs
+290151,powders,train,1,0.1194,0 0.84872 0.30459 0.30256 0.39465,,data/images/powders/290151.jpg,TerraVita Premium Collection
+229601,powders,train,1,0.1169,0 0.75470 0.43908 0.14872 0.78629,,data/images/powders/229601.jpg,Bixa Botanical
+269334,powders,train,1,0.1868,0 0.81795 0.35156 0.28547 0.65434,,data/images/powders/269334.jpg,North American Herb & Spice
+2641,powders,train,1,0.1656,0 0.81111 0.35631 0.28889 0.57325,,data/images/powders/2641.jpg,Herbalife
+55106,powders,train,1,0.1456,0 0.69658 0.50058 0.14872 0.97880,,data/images/powders/55106.jpg,KAL
+24066,powders,train,1,0.4343,0 0.73671 0.58763 0.52659 0.82473,,data/images/powders/24066.jpg,Integrative Therapeutics
+268325,powders,train,1,0.087,0 0.86239 0.26706 0.25812 0.33708,,data/images/powders/268325.jpg,Herbal Hills
+289646,powders,train,1,0.1069,0 0.84615 0.30651 0.29060 0.36782,,data/images/powders/289646.jpg,TerraVita Premium Collection
+65284,powders,train,1,0.0761,0 0.89658 0.63207 0.20684 0.36773,,data/images/powders/65284.jpg,BIOVEA Natural Foods
+290180,powders,train,1,0.1229,0 0.84872 0.32183 0.30256 0.40614,,data/images/powders/290180.jpg,TerraVita Premium Collection
+282741,powders,train,1,0.1146,0 0.85043 0.29885 0.29914 0.38315,,data/images/powders/282741.jpg,TerraVita Premium Collection
+37778,powders,train,1,0.1464,0 0.77778 0.57128 0.19487 0.75145,,data/images/powders/37778.jpg,Giant Sports
+314502,powders,train,1,0.22,0 0.85527 0.49225 0.24274 0.90632,,data/images/powders/314502.jpg,NOW Sports
+282015,powders,train,1,0.1151,0 0.85128 0.31609 0.29744 0.38698,,data/images/powders/282015.jpg,TerraVita Premium Collection
+299243,powders,train,1,0.4976,0 0.74444 0.50340 0.51111 0.97358,,data/images/powders/299243.jpg,Progressive Professional from Progressive Laboratories
+290325,powders,train,1,0.1185,0 0.84530 0.31800 0.30940 0.38315,,data/images/powders/290325.jpg,TerraVita Premium Collection
+308427,powders,train,1,0.0781,0 0.81026 0.40489 0.11282 0.69248,,data/images/powders/308427.jpg,Optimum Nutrition
+220974,powders,train,1,0.2151,0 0.88006 0.49555 0.22393 0.96048,,data/images/powders/220974.jpg,Nikken Kenzen
+17585,powders,train,1,0.146,0 0.88580 0.32882 0.22839 0.63907,,data/images/powders/17585.jpg,ON Optimum Nutrition
+290329,powders,train,1,0.1217,0 0.84872 0.30459 0.30256 0.40231,,data/images/powders/290329.jpg,TerraVita Premium Collection
+290574,powders,train,1,0.1379,0 0.84615 0.33141 0.30769 0.44829,,data/images/powders/290574.jpg,TerraVita Premium Collection
+256659,powders,train,1,0.1508,0 0.83675 0.25671 0.32650 0.46203,,data/images/powders/256659.jpg,Natural Vitality
+271118,powders,train,1,0.3159,0 0.81453 0.49508 0.37094 0.85169,,data/images/powders/271118.jpg,Warrior Strong Wellness
+285124,powders,train,1,0.1215,0 0.85043 0.32183 0.29914 0.40614,,data/images/powders/285124.jpg,TerraVita Premium Collection
+222716,powders,train,1,0.1809,0 0.84843 0.50082 0.18120 0.99836,,data/images/powders/222716.jpg,Health Ranger Select
+297169,powders,train,1,0.2318,0 0.59621 0.64588 0.71691 0.32333,,data/images/powders/297169.jpg,Herb Stop
+71667,powders,train,1,0.0937,0 0.74017 0.26431 0.19145 0.48951,,data/images/powders/71667.jpg,Muscle Empire
+304071,powders,train,1,0.0959,0 0.74957 0.38034 0.13846 0.69231,,data/images/powders/304071.jpg,Shaklee Performance
+11075,softgels,train,1,0.2202,0 0.85356 0.40806 0.27350 0.80507,,data/images/softgels/11075.jpg,Physician's Preference
+57636,softgels,train,1,0.3364,0 0.52735 0.50995 0.37094 0.90695,,data/images/softgels/57636.jpg,Irwin Naturals
+329414,softgels,train,1,0.1042,0 0.84900 0.42281 0.30199 0.34507,,data/images/softgels/329414.jpg,Qunol
+55838,softgels,train,1,0.1244,0 0.79513 0.46459 0.33256 0.37404,,data/images/softgels/55838.jpg,Pharmax
+219425,softgels,train,1,0.2761,0 0.85584 0.50909 0.28832 0.95762,,data/images/softgels/219425.jpg,Gt
+58135,softgels,train,1,0.1191,0 0.60684 0.30741 0.22906 0.52000,,data/images/softgels/58135.jpg,Good 'N Natural
+11630,softgels,train,1,0.2509,0 0.83134 0.47672 0.30085 0.83405,,data/images/softgels/11630.jpg,Sonoran Bloom
+212135,softgels,train,1,0.1641,0 0.80513 0.29772 0.28034 0.58547,,data/images/softgels/212135.jpg,Jarrow Formulas
+323273,softgels,train,1,0.1956,0 0.86182 0.48864 0.27635 0.70761,,data/images/softgels/323273.jpg,Irwin Naturals
+206922,softgels,train,1,0.1471,0 0.26529 0.54773 0.43930 0.33487,,data/images/softgels/206922.jpg,Mission Pharmacal CitraNatal
+65954,softgels,train,1,0.1747,0 0.80513 0.38085 0.23932 0.73019,,data/images/softgels/65954.jpg,NutraSea +D
+53456,softgels,train,1,0.1361,0 0.86923 0.39584 0.24786 0.54910,,data/images/softgels/53456.jpg,OL Olympian Labs
+310249,softgels,train,1,0.1396,0 0.81681 0.33878 0.26496 0.52699,,data/images/softgels/310249.jpg,Ee Essential elements
+6160,softgels,train,1,0.1551,0 0.82393 0.41428 0.27009 0.57415,,data/images/softgels/6160.jpg,Vitabase
+292090,softgels,train,1,0.1582,0 0.85727 0.43433 0.26838 0.58961,,data/images/softgels/292090.jpg,Irwin Naturals
+292079,softgels,train,1,0.1652,0 0.84786 0.36869 0.30427 0.54295,,data/images/softgels/292079.jpg,Irwin Naturals
+292097,softgels,train,1,0.1704,0 0.86239 0.43120 0.27521 0.61923,,data/images/softgels/292097.jpg,Irwin Naturals
+292062,softgels,train,1,0.1807,0 0.86239 0.41214 0.27521 0.65676,,data/images/softgels/292062.jpg,Irwin Naturals
+63819,softgels,train,1,0.0984,0 0.87350 0.24000 0.25299 0.38913,,data/images/softgels/63819.jpg,MuscleTech Essential Series
+314129,softgels,train,1,0.1073,0 0.84159 0.33768 0.29060 0.36928,,data/images/softgels/314129.jpg,NOW
+44677,softgels,train,1,0.1574,0 0.86923 0.40783 0.25128 0.62652,,data/images/softgels/44677.jpg,Irwin Naturals
+292075,softgels,train,1,0.1718,0 0.85812 0.45377 0.26667 0.64437,,data/images/softgels/292075.jpg,Irwin Naturals
+11443,softgels,train,1,0.1817,0 0.84330 0.45900 0.29744 0.61087,,data/images/softgels/11443.jpg,SaveWorldHealth.com
+2781,softgels,train,1,0.1442,0 0.16752 0.39456 0.24274 0.59390,,data/images/softgels/2781.jpg,BioRhythm
+56653,softgels,train,1,0.2689,0 0.78718 0.52155 0.35726 0.75268,,data/images/softgels/56653.jpg,Douglas Laboratories
+244574,softgels,train,1,0.3864,0 0.73527 0.38029 0.52947 0.72979,,data/images/softgels/244574.jpg,I.Q. Essentials
+37269,softgels,train,2,0.1724,0 0.50405 0.49699 0.99190 0.12906;0 0.50220 0.80952 0.99218 0.04475,,data/images/softgels/37269.jpg,Womens Choice Pharmaceuticals
+264277,softgels,train,2,0.2954,0 0.77327 0.34494 0.45347 0.51721;0 0.66975 0.77909 0.24074 0.25294,,data/images/softgels/264277.jpg,ALLMAX
+278497,softgels,train,1,0.0851,0 0.36496 0.22379 0.21026 0.40482,,data/images/softgels/278497.jpg,Bausch & Lomb
+179060,softgels,train,1,0.2274,0 0.84017 0.43195 0.28889 0.78706,,data/images/softgels/179060.jpg,ChildLife Essentials
+323286,softgels,train,1,0.1857,0 0.83276 0.56325 0.33447 0.55535,,data/images/softgels/323286.jpg,Irwin Naturals
+14578,softgels,train,1,0.1178,0 0.11339 0.69231 0.19145 0.61538,,data/images/softgels/14578.jpg,Charge! Health Products
+58007,softgels,train,1,0.0737,0 0.86667 0.32341 0.22564 0.32674,,data/images/softgels/58007.jpg,Purely Inspired
+292121,softgels,train,1,0.1987,0 0.84615 0.41022 0.30769 0.64585,,data/images/softgels/292121.jpg,Irwin Naturals
+73516,softgels,train,1,0.1276,0 0.84188 0.27747 0.31624 0.40355,,data/images/softgels/73516.jpg,Protocol For Life Balance
+3097,softgels,train,1,0.1204,0 0.86752 0.35848 0.23077 0.52180,,data/images/softgels/3097.jpg,ENP
+3100,softgels,train,1,0.1744,0 0.85014 0.52143 0.21538 0.80963,,data/images/softgels/3100.jpg,ENP
+205144,softgels,train,1,0.1792,0 0.83162 0.40479 0.33675 0.53201,,data/images/softgels/205144.jpg,Kyolic
+44751,softgels,train,1,0.1731,0 0.86496 0.41357 0.27009 0.64079,,data/images/softgels/44751.jpg,Irwin Naturals
+6451,softgels,train,1,0.135,0 0.77521 0.28589 0.28889 0.46714,,data/images/softgels/6451.jpg,VitaCeutical Labs
+45711,tablets,train,1,0.2089,0 0.84530 0.45046 0.27863 0.74989,,data/images/tablets/45711.jpg,Trigen Laboratories
+42684,tablets,train,2,0.2748,0 0.82735 0.60166 0.30769 0.66207;0 0.15812 0.38863 0.30940 0.22989,,data/images/tablets/42684.jpg,Rainbow Light
+218363,tablets,train,1,0.2321,0 0.85926 0.42548 0.28148 0.82442,,data/images/tablets/218363.jpg,Pacific BioLogic
+54051,tablets,train,2,0.4647,0 0.77863 0.50580 0.32650 0.96466;0 0.14957 0.28950 0.29231 0.51216,,data/images/tablets/54051.jpg,VitaCeutical Labs
+79606,tablets,train,1,0.1781,0 0.76838 0.25300 0.46325 0.38437,,data/images/tablets/79606.jpg,Highland Laboratories
+286875,tablets,train,1,0.152,0 0.83419 0.23606 0.33162 0.45832,,data/images/tablets/286875.jpg,Renue By Science
+322771,tablets,train,1,0.2735,0 0.53647 0.42994 0.32992 0.82906,,data/images/tablets/322771.jpg,Planetary Herbals
+266981,tablets,train,1,0.2401,0 0.82479 0.45461 0.29573 0.81188,,data/images/tablets/266981.jpg,Dee Cee Laboratories
+51002,tablets,train,1,0.0813,0 0.85643 0.33641 0.16761 0.48499,,data/images/tablets/51002.jpg,Nuun
+56510,tablets,train,1,0.2181,0 0.83248 0.36120 0.31111 0.70103,,data/images/tablets/56510.jpg,PhysioLogics
+245359,tablets,train,1,0.2092,0 0.64416 0.42708 0.25128 0.83258,,data/images/tablets/245359.jpg,Real Health
+250641,tablets,train,1,0.2808,0 0.81966 0.41148 0.36068 0.77842,,data/images/tablets/250641.jpg,Puritan's Pride
+81294,tablets,train,1,0.0989,0 0.83846 0.47650 0.29914 0.33063,,data/images/tablets/81294.jpg,Health Concerns
+308122,tablets,train,1,0.1622,0 0.85043 0.31041 0.27521 0.58928,,data/images/tablets/308122.jpg,Nugevity
+253114,tablets,train,1,0.1006,0 0.86496 0.26812 0.27009 0.37266,,data/images/tablets/253114.jpg,Nature's Bounty
+25861,tablets,train,1,0.129,0 0.70940 0.34227 0.19487 0.66200,,data/images/tablets/25861.jpg,Equate
+264185,tablets,train,1,0.3024,0 0.50086 0.49042 0.31111 0.97192,,data/images/tablets/264185.jpg,Sancilio & Company
+320486,tablets,train,1,0.2486,0 0.85328 0.44132 0.29345 0.84727,,data/images/tablets/320486.jpg,Rite Aid
+204608,tablets,train,1,0.1465,0 0.85385 0.38812 0.29231 0.50115,,data/images/tablets/204608.jpg,NOW
+214080,tablets,train,1,0.0959,0 0.65527 0.23822 0.22564 0.42507,,data/images/tablets/214080.jpg,Solgar
+70313,tablets,train,1,0.0735,0 0.54188 0.32584 0.29744 0.24707,,data/images/tablets/70313.jpg,Simply Supplements
+26786,tablets,train,1,0.2393,0 0.51584 0.67090 0.96832 0.24711,,data/images/tablets/26786.jpg,Metagenics
+270118,tablets,train,1,0.1915,0 0.79402 0.51258 0.19658 0.97407,,data/images/tablets/270118.jpg,MuscleTech
+229219,tablets,train,1,0.2056,0 0.83846 0.41387 0.32308 0.63633,,data/images/tablets/229219.jpg,Zenwise Health
+203480,tablets,train,1,0.0893,0 0.87192 0.52348 0.25615 0.34852,,data/images/tablets/203480.jpg,Terry Naturally
+246699,tablets,train,2,0.2002,0 0.84900 0.22103 0.30199 0.37752;0 0.84921 0.84827 0.30159 0.28591,,data/images/tablets/246699.jpg,Universal
+66350,tablets,train,1,0.0597,0 0.57521 0.27819 0.25128 0.23766,,data/images/tablets/66350.jpg,Member's Mark
+49313,tablets,train,1,0.062,0 0.85641 0.17145 0.25299 0.24521,,data/images/tablets/49313.jpg,Nature's Bounty
+260845,tablets,train,1,0.4571,0 0.66923 0.35588 0.66154 0.69089,,data/images/tablets/260845.jpg,Wonder Laboratories
+276059,tablets,train,1,0.1291,0 0.82564 0.31411 0.30085 0.42927,,data/images/tablets/276059.jpg,Biophix
+57695,tablets,train,1,0.1865,0 0.61111 0.37876 0.26154 0.71308,,data/images/tablets/57695.jpg,Good 'N Natural
+213301,tablets,train,1,0.2482,0 0.58348 0.47293 0.28376 0.87466,,data/images/tablets/213301.jpg,Planetary Herbals
+57759,tablets,train,1,0.1115,0 0.60513 0.27924 0.24615 0.45314,,data/images/tablets/57759.jpg,Good 'N Natural
+287368,tablets,train,1,0.2016,0 0.56068 0.40627 0.31111 0.64798,,data/images/tablets/287368.jpg,MegaFood
+306933,tablets,train,1,0.1873,0 0.83590 0.36266 0.29060 0.64451,,data/images/tablets/306933.jpg,Pharmaxa Labs
+71142,tablets,train,1,0.0842,0 0.54444 0.26171 0.28889 0.29162,,data/images/tablets/71142.jpg,Simply Supplements
+267345,tablets,train,1,0.2603,0 0.84359 0.44516 0.31282 0.83203,,data/images/tablets/267345.jpg,Garden of Life Dr. Formulated
+64365,tablets,train,1,0.1004,0 0.68120 0.28941 0.19658 0.51069,,data/images/tablets/64365.jpg,CVS Pharmacy
+310489,tablets,train,1,0.1476,0 0.79630 0.54963 0.25128 0.58733,,data/images/tablets/310489.jpg,Orzax
+265839,tablets,train,1,0.2655,0 0.82137 0.49758 0.28547 0.92992,,data/images/tablets/265839.jpg,DC
+250331,gummies,val,1,0.1869,0 0.58461 0.53286 0.27009 0.69208,,data/images/gummies/250331.jpg,Emergen-C
+212222,gummies,val,1,0.1648,0 0.72536 0.41967 0.21197 0.77772,,data/images/gummies/212222.jpg,Sundown Kids
+216328,gummies,val,1,0.4171,0 0.70285 0.39453 0.59430 0.70180,,data/images/gummies/216328.jpg,Carlson
+242661,gummies,val,1,0.1711,0 0.73390 0.45655 0.22564 0.75842,,data/images/gummies/242661.jpg,Sundown Kids
+319416,gummies,val,1,0.4058,0 0.77664 0.49785 0.41709 0.97281,,data/images/gummies/319416.jpg,Dr. Tobias
+250086,gummies,val,1,0.1588,0 0.72735 0.53673 0.26838 0.59175,,data/images/gummies/250086.jpg,vitafusion
+274613,gummies,val,1,0.0821,0 0.31795 0.44597 0.10940 0.75005,,data/images/gummies/274613.jpg,Natrol
+286327,gummies,val,1,0.1232,0 0.66410 0.35421 0.24103 0.51127,,data/images/gummies/286327.jpg,vitafusion
+314619,gummies,val,1,0.1519,0 0.82621 0.28326 0.28376 0.53524,,data/images/gummies/314619.jpg,Flamingo Supplements
+291981,gummies,val,1,0.2014,0 0.87521 0.44067 0.24957 0.80692,,data/images/gummies/291981.jpg,Align
+70625,liquids,val,1,0.3837,0 0.75204 0.44778 0.49593 0.77367,,data/images/liquids/70625.jpg,Liquid Health
+327842,liquids,val,1,0.1048,0 0.60826 0.33097 0.22393 0.46778,,data/images/liquids/327842.jpg,Mountain Meadow Herbs
+235122,liquids,val,1,0.1532,0 0.84103 0.24587 0.31795 0.48168,,data/images/liquids/235122.jpg,Herbal Terra
+259163,liquids,val,1,0.1064,0 0.61197 0.35526 0.22564 0.47156,,data/images/liquids/259163.jpg,Mountain Meadow Herbs
+234205,liquids,val,1,0.1542,0 0.84274 0.24845 0.31453 0.49027,,data/images/liquids/234205.jpg,Herbal Terra
+76729,liquids,val,1,0.1753,0 0.15641 0.33608 0.29231 0.59978,,data/images/liquids/76729.jpg,Life
+81546,liquids,val,1,0.0669,0 0.81837 0.18514 0.23548 0.28407,,data/images/liquids/81546.jpg,Harmonic Innerprizes
+223531,liquids,val,1,0.4097,0 0.32087 0.61682 0.62064 0.66012,,data/images/liquids/223531.jpg,Natures Plus AgeLoss
+234062,liquids,val,1,0.1387,0 0.84188 0.25093 0.31624 0.43855,,data/images/liquids/234062.jpg,Herbal Terra
+259342,liquids,val,1,0.1137,0 0.87265 0.32775 0.24103 0.47156,,data/images/liquids/259342.jpg,Mountain Meadow Herbs
+330569,powders,val,1,0.062,0 0.62023 0.52615 0.21368 0.29024,,data/images/powders/330569.jpg,BulkSupplements.com
+277800,powders,val,1,0.1142,0 0.12137 0.25960 0.23590 0.48404,,data/images/powders/277800.jpg,Whole World Botanicals
+333961,powders,val,1,0.1249,0 0.87236 0.44494 0.22564 0.55349,,data/images/powders/333961.jpg,Rich Piana 5% Nutrition
+310665,powders,val,1,0.124,0 0.25191 0.51386 0.46693 0.26559,,data/images/powders/310665.jpg,BulkSupplements.com
+231012,powders,val,1,0.2883,0 0.85299 0.50893 0.29402 0.98064,,data/images/powders/231012.jpg,Divine Health
+253904,powders,val,1,0.1408,0 0.27091 0.53387 0.52999 0.26559,,data/images/powders/253904.jpg,BulkSupplements.com
+253589,powders,val,1,0.1273,0 0.25643 0.57082 0.46313 0.27483,,data/images/powders/253589.jpg,BulkSupplements.com
+213048,powders,val,1,0.1473,0 0.80741 0.29641 0.30085 0.48947,,data/images/powders/213048.jpg,Harmonic Innerprizes
+183893,powders,val,1,0.3653,0 0.19176 0.48744 0.37475 0.97487,,data/images/powders/183893.jpg,Vibrant Health
+241347,powders,val,1,0.2153,0 0.65470 0.47182 0.24501 0.87888,,data/images/powders/241347.jpg,Garden of Life
+337652,softgels,val,1,0.1919,0 0.84986 0.35494 0.30028 0.63898,,data/images/softgels/337652.jpg,Carlson
+304904,softgels,val,1,0.1304,0 0.61282 0.26761 0.32992 0.39521,,data/images/softgels/304904.jpg,Carlson
+304912,softgels,val,1,0.1608,0 0.62821 0.38093 0.25812 0.62294,,data/images/softgels/304912.jpg,Carlson
+304779,softgels,val,1,0.2453,0 0.64359 0.45281 0.30940 0.79283,,data/images/softgels/304779.jpg,Carlson
+306172,softgels,val,1,0.1364,0 0.64786 0.37840 0.28376 0.48056,,data/images/softgels/306172.jpg,Carlson
+337513,softgels,val,1,0.2302,0 0.82507 0.34974 0.34986 0.65799,,data/images/softgels/337513.jpg,Carlson
+309258,softgels,val,1,0.1884,0 0.61197 0.38712 0.30085 0.62626,,data/images/softgels/309258.jpg,Carlson
+309815,softgels,val,1,0.2566,0 0.64672 0.46946 0.32137 0.79844,,data/images/softgels/309815.jpg,Carlson
+337507,softgels,val,1,0.2414,0 0.84388 0.40678 0.31225 0.77296,,data/images/softgels/337507.jpg,Carlson
+337523,softgels,val,1,0.2105,0 0.55271 0.33153 0.33846 0.62203,,data/images/softgels/337523.jpg,Carlson
+250441,tablets,val,1,0.2295,0 0.87436 0.50797 0.25128 0.91346,,data/images/tablets/250441.jpg,Viva Vitamins
+77726,tablets,val,1,0.0757,0 0.84359 0.33093 0.24444 0.30956,,data/images/tablets/77726.jpg,Natrol
+252501,tablets,val,2,0.2432,0 0.15641 0.13862 0.29914 0.23888;0 0.84103 0.27460 0.31795 0.54023,,data/images/tablets/252501.jpg,Natures Plus AgeLoss
+327184,tablets,val,1,0.2752,0 0.82536 0.42543 0.33333 0.82560,,data/images/tablets/327184.jpg,Dr. Mercola
+36463,tablets,val,1,0.278,0 0.60997 0.50000 0.27863 0.99780,,data/images/tablets/36463.jpg,Thompson
+58460,tablets,val,2,0.3386,0 0.65470 0.46971 0.27009 0.83886;0 0.14701 0.41145 0.25299 0.44273,,data/images/tablets/58460.jpg,EnergyFirst
+295570,tablets,val,1,0.1595,0 0.82650 0.25383 0.34359 0.46431,,data/images/tablets/295570.jpg,Source Naturals
+26948,tablets,val,1,0.0487,0 0.88164 0.44457 0.23672 0.20554,,data/images/tablets/26948.jpg,Bioforce
+318648,tablets,val,1,0.2105,0 0.83390 0.42215 0.31282 0.67305,,data/images/tablets/318648.jpg,Shaklee
+35065,tablets,val,1,0.2284,0 0.81254 0.37860 0.35897 0.63614,,data/images/tablets/35065.jpg,Dr. Mercola
+64064,gummies,test,1,0.1196,0 0.66154 0.27929 0.27009 0.44281,,data/images/gummies/64064.jpg,International Vitamin Corporation
+262635,gummies,test,1,0.1785,0 0.83590 0.30504 0.31453 0.56764,,data/images/gummies/262635.jpg,NATURELO Premium Supplements
+42065,gummies,test,1,0.1452,0 0.83932 0.26786 0.31795 0.45675,,data/images/gummies/42065.jpg,Doctor's Select Nutraceuticals
+285520,gummies,test,1,0.1503,0 0.82479 0.25482 0.32650 0.46025,,data/images/gummies/285520.jpg,Orphic Nutrition
+268620,gummies,test,1,0.2084,0 0.85299 0.40028 0.29402 0.70872,,data/images/gummies/268620.jpg,New Age
+335806,gummies,test,1,0.0757,0 0.58604 0.21134 0.21709 0.34890,,data/images/gummies/335806.jpg,Kuli Kuli
+293250,gummies,test,1,0.2919,0 0.83100 0.54911 0.33799 0.86357,,data/images/gummies/293250.jpg,Nature's Way
+301832,gummies,test,1,0.2362,0 0.81966 0.44179 0.27863 0.84764,,data/images/gummies/301832.jpg,BeLive
+333148,gummies,test,1,0.1358,0 0.84929 0.36877 0.21368 0.63543,,data/images/gummies/333148.jpg,Lifeable Kids
+1068,gummies,test,1,0.1224,0 0.69031 0.28339 0.29573 0.41390,,data/images/gummies/1068.jpg,Country Life
+215706,liquids,test,1,0.219,0 0.84473 0.38300 0.31054 0.70534,,data/images/liquids/215706.jpg,Village Vitality
+47380,liquids,test,1,0.1203,0 0.84359 0.27726 0.30940 0.38883,,data/images/liquids/47380.jpg,Country Life Realfood Organics
+250750,liquids,test,1,0.0774,0 0.69145 0.37650 0.14872 0.52078,,data/images/liquids/250750.jpg,Nordic Naturals
+13918,liquids,test,1,0.2061,0 0.21466 0.51039 0.32329 0.63741,,data/images/liquids/13918.jpg,KRKA
+15193,liquids,test,1,0.3185,0 0.28870 0.64369 0.56374 0.56493,,data/images/liquids/15193.jpg,Nature's Plus
+295291,liquids,test,1,0.2524,0 0.84274 0.46093 0.30085 0.83889,,data/images/liquids/295291.jpg,Tropical Oasis
+15042,liquids,test,1,0.2721,0 0.36378 0.57678 0.72249 0.37662,,data/images/liquids/15042.jpg,Nature's Plus
+258888,liquids,test,1,0.2169,0 0.84605 0.58006 0.30789 0.70439,,data/images/liquids/258888.jpg,Tropical Oasis
+3104,liquids,test,1,0.1504,0 0.84843 0.29096 0.28718 0.52356,,data/images/liquids/3104.jpg,Tropical Oasis
+245239,liquids,test,1,0.1753,0 0.77407 0.32175 0.27521 0.63694,,data/images/liquids/245239.jpg,DaVinci Laboratories of Vermont
+257770,powders,test,1,0.0858,0 0.84615 0.16651 0.30427 0.28190,,data/images/powders/257770.jpg,Jacked Factory Essential Series
+28991,powders,test,1,0.1571,0 0.81880 0.26349 0.33504 0.46891,,data/images/powders/28991.jpg,Vitamins Direct
+233249,powders,test,1,0.2041,0 0.81111 0.40433 0.29914 0.68225,,data/images/powders/233249.jpg,Allergy Research Group
+229140,powders,test,1,0.1723,0 0.84782 0.42575 0.21795 0.79038,,data/images/powders/229140.jpg,Ora
+332854,powders,test,1,0.0944,0 0.69801 0.38368 0.12992 0.72632,,data/images/powders/332854.jpg,Beverly International
+200196,powders,test,1,0.1751,0 0.50108 0.72973 0.97827 0.17898,,data/images/powders/200196.jpg,Banyan Botanicals
+36779,powders,test,1,0.0668,0 0.85698 0.13978 0.27009 0.24721,,data/images/powders/36779.jpg,The Fiber 35 Diet
+180626,powders,test,1,0.0878,0 0.59402 0.53274 0.09646 0.91065,,data/images/powders/180626.jpg,ISOPURE
+230265,powders,test,1,0.0551,0 0.65928 0.21401 0.21299 0.25866,,data/images/powders/230265.jpg,Great Lakes Gelatin
+224746,powders,test,1,0.187,0 0.86838 0.50402 0.26325 0.71049,,data/images/powders/224746.jpg,Dymatize
+240264,softgels,test,1,0.2187,0 0.85128 0.38435 0.29744 0.73515,,data/images/softgels/240264.jpg,Nordic Naturals
+81952,softgels,test,1,0.2106,0 0.86239 0.38796 0.27521 0.76514,,data/images/softgels/81952.jpg,Nordic Naturals
+288746,softgels,test,1,0.1776,0 0.84786 0.35775 0.28034 0.63367,,data/images/softgels/288746.jpg,Nordic Naturals
+2187,softgels,test,1,0.2206,0 0.86011 0.40035 0.27977 0.78834,,data/images/softgels/2187.jpg,Nordic Naturals
+223176,softgels,test,1,0.2026,0 0.85669 0.37284 0.28661 0.70695,,data/images/softgels/223176.jpg,Nordic Naturals
+230469,softgels,test,1,0.2258,0 0.77436 0.39222 0.30085 0.75069,,data/images/softgels/230469.jpg,Dr. David Williams
+277309,softgels,test,1,0.2144,0 0.84615 0.36403 0.30769 0.69682,,data/images/softgels/277309.jpg,Nordic Naturals
+304619,softgels,test,1,0.3851,0 0.76752 0.54661 0.46154 0.83434,,data/images/softgels/304619.jpg,Nature's Way
+223173,softgels,test,1,0.2018,0 0.85527 0.38792 0.28034 0.71988,,data/images/softgels/223173.jpg,Nordic Naturals
+26332,softgels,test,1,0.2056,0 0.86154 0.38872 0.27692 0.74235,,data/images/softgels/26332.jpg,Nordic Naturals
+212280,tablets,test,3,0.2133,0 0.13219 0.10469 0.22906 0.20741;0 0.58689 0.20596 0.24615 0.27330;0 0.88006 0.66593 0.21368 0.46119,,data/images/tablets/212280.jpg,Nature's Way
+305662,tablets,test,1,0.1579,0 0.56410 0.35535 0.27350 0.57724,,data/images/tablets/305662.jpg,Banyan Botanicals
+247049,tablets,test,1,0.1341,0 0.84786 0.26998 0.30427 0.44069,,data/images/tablets/247049.jpg,NusaPure
+282890,tablets,test,1,0.1683,0 0.83675 0.31395 0.32650 0.51551,,data/images/tablets/282890.jpg,Herbal Secrets
+303287,tablets,test,1,0.1901,0 0.72735 0.45382 0.31624 0.60111,,data/images/tablets/303287.jpg,NeoLife Nutritionals
+239732,tablets,test,1,0.1851,0 0.74982 0.33834 0.48576 0.38106,,data/images/tablets/239732.jpg,SP Standard Process
+283262,tablets,test,1,0.3247,0 0.82906 0.49630 0.34188 0.94987,,data/images/tablets/283262.jpg,LuckyVitamin
+80495,tablets,test,1,0.3873,0 0.50084 0.20477 0.99833 0.38799,,data/images/tablets/80495.jpg,Nature's Way
+228683,tablets,test,1,0.0716,0 0.15592 0.12897 0.30458 0.23521,,data/images/tablets/228683.jpg,Higher Nature
+40789,tablets,test,1,0.062,0 0.17094 0.12264 0.32821 0.18905,,data/images/tablets/40789.jpg,Higher Nature

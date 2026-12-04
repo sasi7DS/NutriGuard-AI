@@ -1,0 +1,59 @@
+unit_raw,unit_std,rows
+mg,mg,14878
+NP,(no amount),10956
+Gram(s),g,4998
+mcg,mcg,3788
+Calorie(s),kcal,1464
+IU,IU,912
+{Calories},kcal,389
+g,g,350
+mcg DFE,mcg,265
+mcg RAE,mcg,95
+Not Present,(no amount),88
+mg NE,mg,43
+mL,mL,36
+kJ,kJ,14
+None,(no amount),9
+%,%,9
+Calories,kcal,8
+q.s.,(no amount),8
+Kcal(s),kcal,8
+CU,CU,7
+Teaspoon(s),teaspoon(s),7
+DU,DU,6
+LU,LU,6
+HUT,HUT,6
+(none),(no amount),4
+CFU,CFU,4
+Grain(s),grain(s),4
+Kcal,kcal,4
+mg a-tocopherol,mg,4
+PU,PU,3
+mg/l(s),mg/l(s),3
+UI,IU,3
+ng,ng,2
+mg AT,mg,2
+GDU,GDU,2
+,(no amount),1
+ALU,ALU,1
+AG,AG,1
+FIP,FIP,1
+DP,DP,1
+HCU,HCU,1
+Capsule(s),capsule(s),1
+MCU,MCU,1
+Lac.U.,Lac.U.,1
+INVU,INVU,1
+IU mg,iu mg,1
+USP,USP,1
+SKB,SKB,1
+SPU,SPU,1
+fl. Oz.,fl. oz.,1
+gm,g,1
+cc,cc,1
+cfu/g,cfu/g,1
+mg RAE,mg,1
+mmg,mmg,1
+mgs,mg,1
+mg {alpha}-TE,mg,1
+ug,mcg,1

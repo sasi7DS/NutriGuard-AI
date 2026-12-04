@@ -1,0 +1,7 @@
+labels,model,item_f1,f1_ci,item_recall,item_precision,pred_items
+150 baseline labels,Rules (crop),0.675,0.608-0.727,0.611,0.754,1322
+150 baseline labels,Logistic regression,0.695,0.636-0.744,0.63,0.774,1330
+150 baseline labels,BiLSTM (M3),0.725,0.662-0.777,0.657,0.809,1327
+all 450 test labels,Rules (crop),0.664,0.630-0.697,0.591,0.759,3505
+all 450 test labels,Logistic regression,0.685,0.653-0.717,0.604,0.79,3443
+all 450 test labels,BiLSTM (M3),0.716,0.683-0.749,0.636,0.82,3492

@@ -1,0 +1,160 @@
+stage,id,title,file,rows,saved_at
+00_setup_check,T01,Environment checks,reports/00_setup_check/T01_environment_checks.csv,26.0,2026-10-26 11:45
+00_setup_check,T02,Raw files per form,reports/00_setup_check/T02_raw_files_per_form.csv,5.0,2026-10-26 11:45
+01_data_audit,F01,Eligibility funnel,reports/01_data_audit/F01_eligibility_funnel.png,,2026-10-26 18:45
+01_data_audit,M00,metrics,reports/01_data_audit/metrics.json,,2026-10-26 15:23
+01_data_audit,T01,Labels and completeness per download folder,reports/01_data_audit/T01_labels_and_completeness_per_download_folder.csv,5.0,2026-10-26 18:44
+01_data_audit,T02,Physical state by folder,reports/01_data_audit/T02_physical_state_by_folder.csv,10.0,2026-10-26 15:23
+01_data_audit,T03,Label relationship types,reports/01_data_audit/T03_label_relationship_types.csv,5.0,2026-10-26 15:23
+01_data_audit,T04,Eligibility funnel per form,reports/01_data_audit/T04_eligibility_funnel_per_form.csv,6.0,2026-10-26 18:45
+01_data_audit,T05,Labels available per form,reports/01_data_audit/T05_labels_available_per_form.csv,5.0,2026-10-26 15:23
+01_data_audit,T06,Files that failed to open,reports/01_data_audit/T06_files_that_failed_to_open.csv,0.0,2026-10-26 15:23
+02_data_collection,F01,Sample label per form,reports/02_data_collection/F01_sample_label_per_form.png,,2026-10-27 16:58
+02_data_collection,F02,Image sizes,reports/02_data_collection/F02_image_sizes.png,,2026-10-27 16:58
+02_data_collection,M00,metrics,reports/02_data_collection/metrics.json,,2026-10-27 16:58
+02_data_collection,T01,Trial download by PDF name,reports/02_data_collection/T01_trial_download_by_pdf_name.csv,2.0,2026-10-27 16:58
+02_data_collection,T02,Candidate pool per form,reports/02_data_collection/T02_candidate_pool_per_form.csv,5.0,2026-10-27 16:58
+02_data_collection,T03,Download results per form,reports/02_data_collection/T03_download_results_per_form.csv,5.0,2026-10-27 16:58
+02_data_collection,T04,Download failure reasons,reports/02_data_collection/T04_download_failure_reasons.csv,0.0,2026-10-27 16:58
+02_data_collection,T05,Images per form,reports/02_data_collection/T05_images_per_form.csv,5.0,2026-10-27 16:58
+02_data_collection,T06,Truth audit sample,reports/02_data_collection/T06_truth_audit_sample.csv,5.0,2026-10-27 16:58
+02_data_collection,T07,Truth audit result,reports/02_data_collection/T07_truth_audit_result.csv,1.0,2026-10-27 16:58
+03_eda_and_data_cleaning,F01,Top ingredients,reports/03_eda_and_data_cleaning/F01_top_ingredients.png,,2026-11-20 19:51
+03_eda_and_data_cleaning,F02,Ingredient rows per label by form,reports/03_eda_and_data_cleaning/F02_ingredient_rows_per_label_by_form.png,,2026-11-20 19:51
+03_eda_and_data_cleaning,F03,Ingredient categories by form,reports/03_eda_and_data_cleaning/F03_ingredient_categories_by_form.png,,2026-11-20 19:51
+03_eda_and_data_cleaning,F04,Dose spread,reports/03_eda_and_data_cleaning/F04_dose_spread.png,,2026-11-20 19:51
+03_eda_and_data_cleaning,F05,Split by form,reports/03_eda_and_data_cleaning/F05_split_by_form.png,,2026-11-20 19:51
+03_eda_and_data_cleaning,M00,metrics,reports/03_eda_and_data_cleaning/metrics.json,,2026-11-20 19:57
+03_eda_and_data_cleaning,T01,Ingredient rows per form,reports/03_eda_and_data_cleaning/T01_ingredient_rows_per_form.csv,5.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T02,Units before and after cleaning,reports/03_eda_and_data_cleaning/T02_units_before_and_after_cleaning.csv,58.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T03,Units not recognised,reports/03_eda_and_data_cleaning/T03_units_not_recognised.csv,4.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T04,Top 100 standard ingredient names,reports/03_eda_and_data_cleaning/T04_top_100_standard_ingredient_names.csv,100.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T05,Synonym examples,reports/03_eda_and_data_cleaning/T05_synonym_examples.csv,60.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T06,Image sizes per form,reports/03_eda_and_data_cleaning/T06_image_sizes_per_form.csv,5.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T07,Labels per form and split,reports/03_eda_and_data_cleaning/T07_labels_per_form_and_split.csv,5.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T08,Split sizes,reports/03_eda_and_data_cleaning/T08_split_sizes.csv,3.0,2026-11-20 19:51
+03_eda_and_data_cleaning,T09,Dose reference (top 50 ingredients),reports/03_eda_and_data_cleaning/T09_dose_reference_top_50_ingredients.csv,50.0,2026-11-20 19:57
+03_eda_and_data_cleaning,T10,Reference coverage of test rows,reports/03_eda_and_data_cleaning/T10_reference_coverage_of_test_rows.csv,5.0,2026-11-20 19:57
+03_eda_and_data_cleaning,T11,Cleaning checks,reports/03_eda_and_data_cleaning/T11_cleaning_checks.csv,7.0,2026-11-20 19:57
+04_end_to_end_baseline,F01,Baseline F1 per form,reports/04_end_to_end_baseline/F01_baseline_f1_per_form.png,,2026-11-07 16:37
+04_end_to_end_baseline,F02,Outcome of true rows,reports/04_end_to_end_baseline/F02_outcome_of_true_rows.png,,2026-11-07 16:37
+04_end_to_end_baseline,F03,Recall by image size,reports/04_end_to_end_baseline/F03_recall_by_image_size.png,,2026-11-07 16:52
+04_end_to_end_baseline,F04,OCR and extracted items on one label,reports/04_end_to_end_baseline/F04_ocr_and_extracted_items_on_one_label.png,,2026-11-07 16:57
+04_end_to_end_baseline,M00,metrics,reports/04_end_to_end_baseline/metrics.json,,2026-11-07 17:00
+04_end_to_end_baseline,T01,PDF resolution check,reports/04_end_to_end_baseline/T01_pdf_resolution_check.csv,20.0,2026-11-07 11:56
+04_end_to_end_baseline,T02,Image sizes after re-rendering,reports/04_end_to_end_baseline/T02_image_sizes_after_re_rendering.csv,5.0,2026-11-07 00:09
+04_end_to_end_baseline,T03,OCR run per form,reports/04_end_to_end_baseline/T03_ocr_run_per_form.csv,5.0,2026-11-07 16:17
+04_end_to_end_baseline,T04,Baseline scores with 95 percent intervals,reports/04_end_to_end_baseline/T04_baseline_scores_with_95_percent_intervals.csv,4.0,2026-11-07 16:36
+04_end_to_end_baseline,T05,Baseline scores per form,reports/04_end_to_end_baseline/T05_baseline_scores_per_form.csv,5.0,2026-11-07 16:37
+04_end_to_end_baseline,T06,Outcome of true rows per form,reports/04_end_to_end_baseline/T06_outcome_of_true_rows_per_form.csv,5.0,2026-11-07 16:37
+04_end_to_end_baseline,T07,Recall by image size,reports/04_end_to_end_baseline/T07_recall_by_image_size.csv,3.0,2026-11-07 16:52
+04_end_to_end_baseline,T08,Example errors,reports/04_end_to_end_baseline/T08_example_errors.csv,20.0,2026-11-07 16:57
+05_panel_annotation,F01,Random sample of annotated panels,reports/05_panel_annotation/F01_random_sample_of_annotated_panels.png,,2026-11-10 13:04
+05_panel_annotation,F02,Panel size as share of the image,reports/05_panel_annotation/F02_panel_size_as_share_of_the_image.png,,2026-11-10 13:04
+05_panel_annotation,M00,metrics,reports/05_panel_annotation/metrics.json,,2026-11-10 13:05
+05_panel_annotation,T01,Annotation summary per form and split,reports/05_panel_annotation/T01_annotation_summary_per_form_and_split.csv,15.0,2026-11-10 13:04
+05_panel_annotation,T02,Images with a problem,reports/05_panel_annotation/T02_images_with_a_problem.csv,0.0,2026-11-10 13:04
+05_panel_annotation,T03,YOLO dataset,reports/05_panel_annotation/T03_yolo_dataset.csv,3.0,2026-11-10 13:04
+06_image_quality_cnn,F01,Damage examples,reports/06_image_quality_cnn/F01_damage_examples.png,,2026-11-14 23:54
+06_image_quality_cnn,F02,Training curves,reports/06_image_quality_cnn/F02_training_curves.png,,2026-11-15 01:22
+06_image_quality_cnn,F03,Confusion matrix and ROC,reports/06_image_quality_cnn/F03_confusion_matrix_and_roc.png,,2026-11-15 01:37
+06_image_quality_cnn,F04,Result per damage type,reports/06_image_quality_cnn/F04_result_per_damage_type.png,,2026-11-15 01:37
+06_image_quality_cnn,F05,Real images rated least usable,reports/06_image_quality_cnn/F05_real_images_rated_least_usable.png,,2026-11-15 01:37
+06_image_quality_cnn,M00,metrics,reports/06_image_quality_cnn/metrics.json,,2026-11-15 01:39
+06_image_quality_cnn,T01,Patch dataset,reports/06_image_quality_cnn/T01_patch_dataset.csv,3.0,2026-11-14 20:12
+06_image_quality_cnn,T02,Training history,reports/06_image_quality_cnn/T02_training_history.csv,17.0,2026-11-15 01:22
+06_image_quality_cnn,T03,Threshold choice on validation,reports/06_image_quality_cnn/T03_threshold_choice_on_validation.csv,19.0,2026-11-15 01:35
+06_image_quality_cnn,T04,Test results vs baselines,reports/06_image_quality_cnn/T04_test_results_vs_baselines.csv,3.0,2026-11-15 01:37
+06_image_quality_cnn,T05,CNN result per damage type,reports/06_image_quality_cnn/T05_cnn_result_per_damage_type.csv,7.0,2026-11-15 01:37
+06_image_quality_cnn,T06,Real test images flagged by size,reports/06_image_quality_cnn/T06_real_test_images_flagged_by_size.csv,3.0,2026-11-15 01:37
+07_panel_detection,F01,YOLO training curves,reports/07_panel_detection/F01_yolo_training_curves.png,,2026-11-14 23:26
+07_panel_detection,F02,Test IoU distribution,reports/07_panel_detection/F02_test_iou_distribution.png,,2026-11-14 23:34
+07_panel_detection,F03,Test predictions vs annotations,reports/07_panel_detection/F03_test_predictions_vs_annotations.png,,2026-11-14 23:34
+07_panel_detection,F04,Example panel crops,reports/07_panel_detection/F04_example_panel_crops.png,,2026-11-14 23:48
+07_panel_detection,M00,metrics,reports/07_panel_detection/metrics.json,,2026-11-14 23:53
+07_panel_detection,T01,YOLO training history,reports/07_panel_detection/T01_yolo_training_history.csv,40.0,2026-11-14 23:26
+07_panel_detection,T02,Confidence threshold on validation,reports/07_panel_detection/T02_confidence_threshold_on_validation.csv,7.0,2026-11-14 23:32
+07_panel_detection,T03,Test results vs whole-image baseline,reports/07_panel_detection/T03_test_results_vs_whole_image_baseline.csv,2.0,2026-11-14 23:34
+07_panel_detection,T04,Test IoU per form,reports/07_panel_detection/T04_test_iou_per_form.csv,5.0,2026-11-14 23:34
+07_panel_detection,T05,Crops per form,reports/07_panel_detection/T05_crops_per_form.csv,5.0,2026-11-14 23:48
+08_ocr_and_tagging_data,F01,Crop vs whole image per form,reports/08_ocr_and_tagging_data/F01_crop_vs_whole_image_per_form.png,,2026-11-16 11:49
+08_ocr_and_tagging_data,F02,OCR time per label,reports/08_ocr_and_tagging_data/F02_ocr_time_per_label.png,,2026-11-16 11:49
+08_ocr_and_tagging_data,F03,Alignment coverage per form,reports/08_ocr_and_tagging_data/F03_alignment_coverage_per_form.png,,2026-11-16 11:52
+08_ocr_and_tagging_data,M00,metrics,reports/08_ocr_and_tagging_data/metrics.json,,2026-11-16 11:55
+08_ocr_and_tagging_data,T01,OCR run on panel crops,reports/08_ocr_and_tagging_data/T01_ocr_run_on_panel_crops.csv,15.0,2026-11-16 11:48
+08_ocr_and_tagging_data,T02,Crop vs whole image on the baseline labels,reports/08_ocr_and_tagging_data/T02_crop_vs_whole_image_on_the_baseline_labels.csv,2.0,2026-11-16 11:49
+08_ocr_and_tagging_data,T03,Crop vs whole image per form,reports/08_ocr_and_tagging_data/T03_crop_vs_whole_image_per_form.csv,5.0,2026-11-16 11:49
+08_ocr_and_tagging_data,T04,Tagger dataset size and tags,reports/08_ocr_and_tagging_data/T04_tagger_dataset_size_and_tags.csv,3.0,2026-11-16 11:52
+08_ocr_and_tagging_data,T05,Alignment coverage per split and form,reports/08_ocr_and_tagging_data/T05_alignment_coverage_per_split_and_form.csv,15.0,2026-11-16 11:52
+08_ocr_and_tagging_data,T06,Example tagged lines,reports/08_ocr_and_tagging_data/T06_example_tagged_lines.csv,15.0,2026-11-16 11:52
+09_ingredient_extraction,F01,BiLSTM training curve,reports/09_ingredient_extraction/F01_bilstm_training_curve.png,,2026-11-16 12:12
+09_ingredient_extraction,F02,Item F1 per form by extractor,reports/09_ingredient_extraction/F02_item_f1_per_form_by_extractor.png,,2026-11-16 12:29
+09_ingredient_extraction,M00,metrics,reports/09_ingredient_extraction/metrics.json,,2026-11-16 12:33
+09_ingredient_extraction,T01,Pass mark fixed before training,reports/09_ingredient_extraction/T01_pass_mark_fixed_before_training.csv,1.0,2026-11-16 12:05
+09_ingredient_extraction,T02,Training data after leaving out uncertain lines,reports/09_ingredient_extraction/T02_training_data_after_leaving_out_uncertain_lines.csv,3.0,2026-11-16 12:05
+09_ingredient_extraction,T03,BiLSTM training history,reports/09_ingredient_extraction/T03_bilstm_training_history.csv,15.0,2026-11-16 12:12
+09_ingredient_extraction,T04,Token-level entity F1 on test lines,reports/09_ingredient_extraction/T04_token_level_entity_f1_on_test_lines.csv,2.0,2026-11-16 12:24
+09_ingredient_extraction,T05,End-to-end item scores vs NIH record,reports/09_ingredient_extraction/T05_end_to_end_item_scores_vs_nih_record.csv,6.0,2026-11-16 12:29
+09_ingredient_extraction,T06,Paired difference BiLSTM minus rules,reports/09_ingredient_extraction/T06_paired_difference_bilstm_minus_rules.csv,2.0,2026-11-16 12:29
+09_ingredient_extraction,T07,Item F1 per form (all test labels),reports/09_ingredient_extraction/T07_item_f1_per_form_all_test_labels.csv,5.0,2026-11-16 12:29
+09_ingredient_extraction,T08,Examples where the extractors disagree,reports/09_ingredient_extraction/T08_examples_where_the_extractors_disagree.csv,20.0,2026-11-16 12:33
+10_rule_based_validation,F01,Flag precision,reports/10_rule_based_validation/F01_flag_precision.png,,2026-11-16 13:32
+10_rule_based_validation,F02,Planted errors caught,reports/10_rule_based_validation/F02_planted_errors_caught.png,,2026-11-16 13:33
+10_rule_based_validation,F03,Doses vs reference,reports/10_rule_based_validation/F03_doses_vs_reference.png,,2026-11-16 13:33
+10_rule_based_validation,M00,metrics,reports/10_rule_based_validation/metrics.json,,2026-11-16 13:33
+10_rule_based_validation,T01,How names were standardised,reports/10_rule_based_validation/T01_how_names_were_standardised.csv,5.0,2026-11-16 13:32
+10_rule_based_validation,T02,Rule flags per split,reports/10_rule_based_validation/T02_rule_flags_per_split.csv,9.0,2026-11-16 13:32
+10_rule_based_validation,T03,How many wrong items the rules catch,reports/10_rule_based_validation/T03_how_many_wrong_items_the_rules_catch.csv,4.0,2026-11-16 13:32
+10_rule_based_validation,T04,Each flag: how often it fires and how often it is right (test),reports/10_rule_based_validation/T04_each_flag_how_often_it_fires_and_how_often_it_is_r.csv,8.0,2026-11-16 13:32
+10_rule_based_validation,T05,Planted errors caught,reports/10_rule_based_validation/T05_planted_errors_caught.csv,5.0,2026-11-16 13:33
+10_rule_based_validation,T06,Example flagged items,reports/10_rule_based_validation/T06_example_flagged_items.csv,20.0,2026-11-16 13:33
+10_rule_based_validation,T07,Safe upper limit checks (test),reports/10_rule_based_validation/T07_safe_upper_limit_checks_test.csv,3.0,2026-11-16 13:33
+11_ml_review_gate,F01,Calibration,reports/11_ml_review_gate/F01_calibration.png,,2026-11-16 13:37
+11_ml_review_gate,F02,Cost vs threshold,reports/11_ml_review_gate/F02_cost_vs_threshold.png,,2026-11-16 13:37
+11_ml_review_gate,F03,Recall vs review rate,reports/11_ml_review_gate/F03_recall_vs_review_rate.png,,2026-11-16 13:42
+11_ml_review_gate,F04,SHAP feature importance,reports/11_ml_review_gate/F04_shap_feature_importance.png,,2026-11-16 13:42
+11_ml_review_gate,F05,SHAP explanation of one item,reports/11_ml_review_gate/F05_shap_explanation_of_one_item.png,,2026-11-16 13:42
+11_ml_review_gate,M00,metrics,reports/11_ml_review_gate/metrics.json,,2026-11-16 13:42
+11_ml_review_gate,T01,Review gate data,reports/11_ml_review_gate/T01_review_gate_data.csv,2.0,2026-11-16 13:37
+11_ml_review_gate,T02,Out-of-fold scores on validation,reports/11_ml_review_gate/T02_out_of_fold_scores_on_validation.csv,2.0,2026-11-16 13:37
+11_ml_review_gate,T03,Cost-optimal thresholds chosen on validation,reports/11_ml_review_gate/T03_cost_optimal_thresholds_chosen_on_validation.csv,3.0,2026-11-16 13:37
+11_ml_review_gate,T04,Review policies on the test items,reports/11_ml_review_gate/T04_review_policies_on_the_test_items.csv,8.0,2026-11-16 13:42
+11_ml_review_gate,T05,"Most important signals (mean absolute SHAP, test)",reports/11_ml_review_gate/T05_most_important_signals_mean_absolute_shap_test.csv,15.0,2026-11-16 13:42
+11_ml_review_gate,T06,"M5 gate per form (test, cost-optimal)",reports/11_ml_review_gate/T06_m5_gate_per_form_test_cost_optimal.csv,5.0,2026-11-16 13:42
+11_ml_review_gate,T07,Sensitivity to the assumed cost of a missed error,reports/11_ml_review_gate/T07_sensitivity_to_the_assumed_cost_of_a_missed_error.csv,4.0,2026-11-16 13:42
+12_recommendation_engine,F01,Autoencoder training curve,reports/12_recommendation_engine/F01_autoencoder_training_curve.png,,2026-11-16 14:44
+12_recommendation_engine,F02,Precision at 5 by model and query source,reports/12_recommendation_engine/F02_precision_at_5_by_model_and_query_source.png,,2026-11-16 14:53
+12_recommendation_engine,M00,metrics,reports/12_recommendation_engine/metrics.json,,2026-11-16 14:53
+12_recommendation_engine,T01,Catalogue per form,reports/12_recommendation_engine/T01_catalogue_per_form.csv,5.0,2026-11-16 14:27
+12_recommendation_engine,T02,Scoring choice on validation,reports/12_recommendation_engine/T02_scoring_choice_on_validation.csv,11.0,2026-11-16 14:47
+12_recommendation_engine,T03,Precision at 5 on the test queries,reports/12_recommendation_engine/T03_precision_at_5_on_the_test_queries.csv,12.0,2026-11-16 14:53
+12_recommendation_engine,T04,Paired bootstrap against the cosine baseline,reports/12_recommendation_engine/T04_paired_bootstrap_against_the_cosine_baseline.csv,12.0,2026-11-16 14:53
+12_recommendation_engine,T05,"Effect of the form filter (test, clean queries)",reports/12_recommendation_engine/T05_effect_of_the_form_filter_test_clean_queries.csv,6.0,2026-11-16 14:53
+12_recommendation_engine,T06,Precision at 5 per form (test),reports/12_recommendation_engine/T06_precision_at_5_per_form_test.csv,10.0,2026-11-16 14:53
+12_recommendation_engine,T07,Example recommendations from OCR queries (test),reports/12_recommendation_engine/T07_example_recommendations_from_ocr_queries_test.csv,25.0,2026-11-16 14:53
+13_genai_summary,F01,LLM summary time,reports/13_genai_summary/F01_llm_summary_time.png,,2026-11-17 19:01
+13_genai_summary,M00,metrics,reports/13_genai_summary/metrics.json,,2026-11-17 19:02
+13_genai_summary,T01,Guardrail self-test (test labels),reports/13_genai_summary/T01_guardrail_self_test_test_labels.csv,4.0,2026-11-17 17:27
+13_genai_summary,T02,Evaluation samples per form,reports/13_genai_summary/T02_evaluation_samples_per_form.csv,5.0,2026-11-17 17:30
+13_genai_summary,T03,Faithfulness of the summaries (test samples),reports/13_genai_summary/T03_faithfulness_of_the_summaries_test_samples.csv,5.0,2026-11-17 19:01
+13_genai_summary,T04,LLM faithfulness per form (sample B),reports/13_genai_summary/T04_llm_faithfulness_per_form_sample_b.csv,5.0,2026-11-17 19:01
+13_genai_summary,T05,Error analysis of blocked LLM summaries,reports/13_genai_summary/T05_error_analysis_of_blocked_llm_summaries.csv,27.0,2026-11-17 19:02
+13_genai_summary,T06,Planted errors in passed LLM summaries (sample B),reports/13_genai_summary/T06_planted_errors_in_passed_llm_summaries_sample_b.csv,3.0,2026-11-17 19:02
+14_database_and_api,F01,Seconds per label by stage,reports/14_database_and_api/F01_seconds_per_label_by_stage.png,,2026-11-19 12:55
+14_database_and_api,M00,metrics,reports/14_database_and_api/metrics.json,,2026-11-19 13:00
+14_database_and_api,T01,Database tables,reports/14_database_and_api/T01_database_tables.csv,5.0,2026-11-19 12:38
+14_database_and_api,T02,API vs Step 11 results on the same test labels,reports/14_database_and_api/T02_api_vs_step_11_results_on_the_same_test_labels.csv,1.0,2026-11-19 12:55
+14_database_and_api,T03,Seconds per label by stage,reports/14_database_and_api/T03_seconds_per_label_by_stage.csv,7.0,2026-11-19 12:55
+14_database_and_api,T04,Endpoint checks,reports/14_database_and_api/T04_endpoint_checks.csv,14.0,2026-11-19 12:55
+14_database_and_api,T05,Automated test results,reports/14_database_and_api/T05_automated_test_results.csv,1.0,2026-11-19 13:00
+15_final_evaluation,F01,Scorecard of acceptance criteria,reports/15_final_evaluation/F01_scorecard_of_acceptance_criteria.png,,2026-11-20 19:44
+15_final_evaluation,F02,End to end on the test set,reports/15_final_evaluation/F02_end_to_end_on_the_test_set.png,,2026-11-20 19:50
+15_final_evaluation,M00,metrics,reports/15_final_evaluation/metrics.json,,2026-11-20 19:46
+15_final_evaluation,T01,Scorecard of acceptance criteria,reports/15_final_evaluation/T01_scorecard_of_acceptance_criteria.csv,10.0,2026-11-20 19:44
+15_final_evaluation,T02,Models against their baselines,reports/15_final_evaluation/T02_models_against_their_baselines.csv,9.0,2026-11-20 19:44
+15_final_evaluation,T03,End to end on the test set,reports/15_final_evaluation/T03_end_to_end_on_the_test_set.csv,9.0,2026-11-20 19:50
+15_final_evaluation,T04,End to end per form,reports/15_final_evaluation/T04_end_to_end_per_form.csv,5.0,2026-11-20 19:50
+15_final_evaluation,T05,Value per label (illustrative assumptions),reports/15_final_evaluation/T05_value_per_label_illustrative_assumptions.csv,12.0,2026-11-20 19:44
+15_final_evaluation,T06,Sensitivity of the value to the assumptions,reports/15_final_evaluation/T06_sensitivity_of_the_value_to_the_assumptions.csv,9.0,2026-11-20 19:44
+15_final_evaluation,T07,Wrong values slipping through the review gate,reports/15_final_evaluation/T07_wrong_values_slipping_through_the_review_gate.csv,28.0,2026-11-20 19:44
+15_final_evaluation,T08,Objectives and where they are answered,reports/15_final_evaluation/T08_objectives_and_where_they_are_answered.csv,10.0,2026-11-20 19:44

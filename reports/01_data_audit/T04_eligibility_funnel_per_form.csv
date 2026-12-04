@@ -1,0 +1,7 @@
+step,tablets,powders,liquids,softgels,gummies,other
+1 files read,19639,18942,1156,2832,4785,6915
+2 valid unique ID,17801,18494,1132,2693,4313,6601
+3 one of the five forms,17801,18494,1132,2693,4313,0
+4 has amounts,17742,18254,1023,2692,4305,0
+5 one per product,7953,10774,677,926,2574,0
+(info) eligible with a PDF name,2717,6037,130,380,1709,0

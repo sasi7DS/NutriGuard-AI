@@ -1,0 +1,6 @@
+{
+  "threshold": 0.34,
+  "patch_size": 128,
+  "long_side": 1024,
+  "patches_per_image": 6
+}

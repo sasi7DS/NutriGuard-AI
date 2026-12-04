@@ -1,0 +1,16 @@
+split,form,labels,true_rows,matched,alignment_coverage
+test,gummies,90,980,714,0.729
+test,liquids,90,1020,742,0.727
+test,powders,90,971,490,0.505
+test,softgels,90,742,585,0.788
+test,tablets,90,790,454,0.575
+train,gummies,120,1332,826,0.62
+train,liquids,120,745,466,0.626
+train,powders,120,982,483,0.492
+train,softgels,120,1000,769,0.769
+train,tablets,120,1211,716,0.591
+val,gummies,90,911,620,0.681
+val,liquids,90,845,534,0.632
+val,powders,90,1019,536,0.526
+val,softgels,90,733,625,0.853
+val,tablets,90,867,522,0.602

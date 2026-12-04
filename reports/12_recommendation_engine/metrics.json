@@ -1,0 +1,73 @@
+{
+  "vocabulary": 2339,
+  "pool_labels": 17651,
+  "chosen_kind": "recon",
+  "chosen_alpha": 0.75,
+  "best_epoch": 241,
+  "clean_p5_headline_cosine": 0.756,
+  "clean_p5_type_cosine": 0.535,
+  "clean_p5_headline_ae_latent": 0.68,
+  "clean_p5_type_ae_latent": 0.606,
+  "clean_p5_headline_ae_recon": 0.715,
+  "clean_p5_type_ae_recon": 0.542,
+  "clean_p5_headline_m4": 0.758,
+  "clean_p5_type_m4": 0.542,
+  "clean_p5_headline_random": 0.135,
+  "clean_p5_type_random": 0.248,
+  "ocr_p5_headline_cosine": 0.523,
+  "ocr_p5_type_cosine": 0.387,
+  "ocr_p5_headline_ae_latent": 0.486,
+  "ocr_p5_type_ae_latent": 0.425,
+  "ocr_p5_headline_ae_recon": 0.506,
+  "ocr_p5_type_ae_recon": 0.407,
+  "ocr_p5_headline_m4": 0.526,
+  "ocr_p5_type_m4": 0.4,
+  "ocr_p5_headline_random": 0.135,
+  "ocr_p5_type_random": 0.248,
+  "clean_ceiling_headline": 0.919,
+  "m4_vs_cosine": {
+    "clean P@5 headline": {
+      "source": "clean",
+      "comparison": "Hybrid (M4: recon, alpha 0.75) - cosine",
+      "metric": "P@5 headline",
+      "difference": 0.002,
+      "ci_low": -0.013,
+      "ci_high": 0.019,
+      "share_of_resamples_not_better": 0.393,
+      "significant": false
+    },
+    "clean P@5 type": {
+      "source": "clean",
+      "comparison": "Hybrid (M4: recon, alpha 0.75) - cosine",
+      "metric": "P@5 type",
+      "difference": 0.008,
+      "ci_low": -0.002,
+      "ci_high": 0.017,
+      "share_of_resamples_not_better": 0.055,
+      "significant": false
+    },
+    "ocr P@5 headline": {
+      "source": "ocr",
+      "comparison": "Hybrid (M4: recon, alpha 0.75) - cosine",
+      "metric": "P@5 headline",
+      "difference": 0.003,
+      "ci_low": -0.005,
+      "ci_high": 0.013,
+      "share_of_resamples_not_better": 0.25,
+      "significant": false
+    },
+    "ocr P@5 type": {
+      "source": "ocr",
+      "comparison": "Hybrid (M4: recon, alpha 0.75) - cosine",
+      "metric": "P@5 type",
+      "difference": 0.013,
+      "ci_low": 0.004,
+      "ci_high": 0.023,
+      "share_of_resamples_not_better": 0.002,
+      "significant": true
+    }
+  },
+  "pass_above_cosine_clean": false,
+  "pass_above_cosine_ocr": false,
+  "other_form_share_without_filter": 0.459
+}

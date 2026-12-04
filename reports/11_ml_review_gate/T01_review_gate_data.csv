@@ -1,0 +1,3 @@
+split,items,labels,wrong_share,mandatory_share
+val (train M5),3267,422,0.197,0.182
+test,3319,387,0.138,0.141

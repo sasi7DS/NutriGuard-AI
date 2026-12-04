@@ -1,0 +1,9 @@
+policy,recall_of_wrong,review_rate,precision,missed_wrong,cost_per_item,recall_ci,review_rate_ci,cost_vs_no_review
+No review,0.0,0.0,0.0,458.0,2.76,,,0.0
+Review everything,1.0,1.0,0.138,0.0,1.0,,,0.638
+Rules: any flag (Step 10),0.655,0.235,0.385,158.0,1.187,,,0.57
+Rules: mandatory flags only,0.524,0.141,0.514,218.0,1.454,,,0.473
+Low confidence + mandatory,0.998,0.981,0.14,1.0,0.987,,,0.642
+Logistic regression gate + mandatory,0.862,0.475,0.25,63.0,0.855,,,0.69
+M5 LightGBM + mandatory (cost-optimal),0.939,0.635,0.204,28.0,0.804,0.906-0.966,0.605-0.666,0.709
+M5 LightGBM + mandatory (review cap 25%),0.725,0.214,0.468,126.0,0.973,0.657-0.787,0.190-0.241,0.647

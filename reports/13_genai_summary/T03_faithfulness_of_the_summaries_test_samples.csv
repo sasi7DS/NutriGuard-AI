@@ -1,0 +1,6 @@
+summary,labels,faithful,faithful_ci,no_advice,disclaimer_raw,median_words,median_seconds,numbers_ok,names_ok,p95_seconds,llm_share_shown,fallback_share
+Template (baseline),100,1.0,by construction,1.0,1.0,62.0,0.0,,,,,
+"LLM alone, rules v1, sample A (first run)",100,0.83,0.745-0.891,0.97,0.78,62.0,12.2,0.86,1.0,15.5,,
+"LLM alone, rules v2, sample A (rules improved here: optimistic)",100,0.98,0.930-0.994,1.0,0.78,62.0,12.2,0.98,1.0,15.5,,
+"LLM alone, rules v2, sample B (fresh: official)",100,0.9,0.826-0.945,1.0,0.88,64.0,11.2,0.92,0.98,15.2,,
+System shown to users (sample B: LLM + guardrails v2 + fallback),100,1.0,by design,1.0,1.0,,,,,,0.9,0.1

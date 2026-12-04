@@ -1,0 +1,5 @@
+test,summaries,share
+false alarms on correct (template) summaries,387,0.0
+planted error caught: wrong number,387,0.9922
+planted error caught: invented ingredient,387,1.0
+planted error caught: advice,387,1.0

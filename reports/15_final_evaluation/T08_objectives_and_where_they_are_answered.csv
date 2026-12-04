@@ -1,0 +1,11 @@
+objective,goal,result,notebook,status
+O1,Reject unusable photos,"M1 recall 1.000, precision 0.996",06,met
+O2,Locate the Supplement Facts panel,"M2 IoU 0.820 [0.747, 0.880] vs 0.185 whole image",07,met
+O3,Read the panel text,amount recall 0.769 (target 0.85),08,not met
+O4,"Extract ingredient, amount, unit",item F1 0.725 vs pass mark 0.7248; +0.052 significant on 450 labels,09,met
+O5,"Standardise units, check doses",planted mg/mcg errors caught 98%; safe upper limits added,10,met
+O6,Send likely-wrong values to a person,recall 0.939 at 63.5% review (cap 25%: 0.725); -32% cost vs rules,11,partly (review rate)
+O7,Recommend similar products (form filter),P@5 0.758 vs cosine 0.756 (tie); form option; 'other forms' 0.751,12,not met (tie)
+O8,"Explain in plain language, no advice",LLM 0.90 faithful (fresh sample); shown to users 1.00; no advice 1.00,13,"system met, LLM alone not"
+O9,"Serve, store and deploy",API = offline results 100%; 13/13 tests; 27.8 s per label; AWS EC2 + Neon,14,partly (speed)
+O10,Measure the value created,see T05/T06 (illustrative assumptions),15,reported

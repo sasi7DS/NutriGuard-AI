@@ -1,0 +1,21 @@
+# Keep the image small and free of secrets: only what the Dockerfile copies is needed.
+.env
+.venv/
+**/__pycache__/
+**/*.pyc
+.ipynb_checkpoints/
+notebooks/
+reports/
+docs/
+tests/
+data/raw/
+data/images/
+data/interim/
+data/processed/pipeline_outputs/
+data/processed/tagging_dataset/
+data/processed/annotation_data/
+data/processed/quality_dataset/
+data/processed/genai/
+data/processed/api/
+*.zip
+*.pem

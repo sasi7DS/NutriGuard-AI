@@ -1,0 +1,13 @@
+source,comparison,metric,difference,ci_low,ci_high,share_of_resamples_not_better,significant
+clean,"Hybrid (M4: recon, alpha 0.75) - cosine",P@5 headline,0.002,-0.013,0.019,0.393,False
+clean,"Hybrid (M4: recon, alpha 0.75) - cosine",P@5 type,0.008,-0.002,0.017,0.055,False
+clean,Autoencoder (latent code) - cosine,P@5 headline,-0.076,-0.119,-0.034,1.0,True
+clean,Autoencoder (latent code) - cosine,P@5 type,0.071,0.05,0.093,0.0,True
+clean,Autoencoder (rebuilt composition) - cosine,P@5 headline,-0.041,-0.071,-0.013,0.997,True
+clean,Autoencoder (rebuilt composition) - cosine,P@5 type,0.007,-0.011,0.026,0.214,False
+ocr,"Hybrid (M4: recon, alpha 0.75) - cosine",P@5 headline,0.003,-0.005,0.013,0.25,False
+ocr,"Hybrid (M4: recon, alpha 0.75) - cosine",P@5 type,0.013,0.004,0.023,0.002,True
+ocr,Autoencoder (latent code) - cosine,P@5 headline,-0.037,-0.067,-0.006,0.994,True
+ocr,Autoencoder (latent code) - cosine,P@5 type,0.038,0.019,0.056,0.0,True
+ocr,Autoencoder (rebuilt composition) - cosine,P@5 headline,-0.017,-0.04,0.005,0.921,False
+ocr,Autoencoder (rebuilt composition) - cosine,P@5 type,0.02,0.005,0.035,0.005,True

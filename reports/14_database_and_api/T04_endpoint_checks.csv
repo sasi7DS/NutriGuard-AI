@@ -1,0 +1,15 @@
+endpoint,query,status,expected,ok,ms
+GET /health,,200,200,True,2326.1
+GET /products,form=gummies&limit=3,200,200,True,234.7
+GET /products/63819,,200,200,True,247.4
+GET /products/63819/similar,form=same,200,200,True,29.3
+GET /products/63819/similar,form=other,200,200,True,25.4
+GET /ingredients/vitamin d,,200,200,True,186.3
+GET /extractions,limit=5,200,200,True,172.7
+GET /extractions/12,,200,200,True,218.3
+POST /summary,,200,200,True,225.2
+GET /reviews/pending,limit=5,200,200,True,205.4
+GET /products/not-a-product,,404,404,True,175.5
+GET /products/63819/similar,form=capsules,422,422,True,9.2
+POST /reviews,,200,200,True,266.6
+POST /reviews,,409,409,True,163.0

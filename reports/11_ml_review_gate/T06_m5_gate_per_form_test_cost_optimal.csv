@@ -1,0 +1,6 @@
+form,items,wrong_share,recall_of_wrong,review_rate,precision,missed_wrong,cost_per_item
+tablets,528,0.174,0.989,0.756,0.228,1.0,0.794
+powders,622,0.241,0.993,0.748,0.32,1.0,0.78
+liquids,785,0.107,0.845,0.502,0.18,13.0,0.833
+softgels,631,0.116,0.959,0.667,0.166,3.0,0.762
+gummies,753,0.078,0.831,0.568,0.114,10.0,0.834

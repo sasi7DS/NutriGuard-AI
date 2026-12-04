@@ -1,0 +1,8 @@
+kind,images,flagged_not_usable,meaning
+blur,72,1.0,recall for this damage (higher is better)
+dark,76,1.0,recall for this damage (higher is better)
+low_resolution,79,1.0,recall for this damage (higher is better)
+motion_blur,67,1.0,recall for this damage (higher is better)
+noise,77,1.0,recall for this damage (higher is better)
+usable,450,0.004,false alarm rate (lower is better)
+washed_out,79,1.0,recall for this damage (higher is better)

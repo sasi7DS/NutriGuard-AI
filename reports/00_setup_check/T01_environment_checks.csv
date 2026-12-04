@@ -1,0 +1,27 @@
+check,ok,detail
+package pandas,True,3.1.0
+package numpy,True,2.5.4
+package yaml,True,6.0.3
+package requests,True,2.34.2
+package fitz,True,2.0
+package PIL,True,13.0.0
+package matplotlib,True,3.11.2
+package sklearn,True,1.9.1
+package openpyxl,True,3.1.5
+python version,True,3.13.9
+import nutriguard,True,C:\Users\Admin\NutriGuard_AI
+config.yaml loaded,True,NutriGuard AI
+folder data/raw,True,
+folder data/images,True,
+folder data/interim,True,
+folder data/processed,True,
+folder models,True,
+folder reports,True,
+folder docs,True,
+folder notebooks,True,
+folder config,True,
+raw files tablets,True,17921 files
+raw files powders,True,27716 files
+raw files liquids,True,780 files
+raw files softgels,True,3521 files
+raw files gummies,True,4331 files

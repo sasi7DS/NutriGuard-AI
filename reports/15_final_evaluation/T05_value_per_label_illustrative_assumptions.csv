@@ -1,0 +1,13 @@
+measure,value
+true rows per label (test set),10.0
+values checked per label (flagged),4.68
+rows typed per label (missed),3.65
+"minutes per label, by hand",4.0
+"minutes per label, with NutriGuard",3.13
+minutes saved per label,0.87
+time saved,22%
+rupees saved per label,2.18
+"rupees saved per month (2,000 labels)",4354
+wrong values caught per 100 labels,95.6
+wrong values slipping through per 100 labels,6.2
+mg/mcg (x1000) errors caught by the rules (planted test),0.98

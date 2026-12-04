@@ -1,0 +1,10 @@
+model,baseline,metric,baseline_value,model_value,gain,verdict
+M1 quality,accept every photo,precision,0.5,0.996,0.496,beats baseline
+M2 panel,OCR the whole image,mean IoU,0.185,0.82,0.635,beats baseline
+Panel crop vs whole image,whole image + rules,item F1,0.594,0.675,0.081,beats baseline
+M3 tagger,regex rules on crops (450 test labels),item F1,0.664,0.716,0.052,beats baseline
+M3 tagger,logistic regression (token level),entity F1,0.861,0.956,0.095,beats baseline
+M5 review gate,rules only,cost per item (lower is better),1.187,0.804,0.383,beats baseline
+M4 recommender,cosine similarity,P@5 headline,0.756,0.758,0.002,tie (not significant)
+M4 recommender,random (same form),P@5 headline,0.135,0.758,0.623,beats baseline
+Gen AI (system),template summary,faithfulness,1.0,1.0,0.0,same

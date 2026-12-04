@@ -1,0 +1,5 @@
+split,sent_to_review_by,items,wrong_items,recall_of_wrong,precision,review_rate,true_rows_not_extracted
+val,any rule flag,3267,643,0.621,0.464,0.263,0.359
+val,mandatory flags only,3267,643,0.495,0.535,0.182,0.359
+test,any rule flag,3319,458,0.655,0.385,0.235,0.304
+test,mandatory flags only,3319,458,0.524,0.514,0.141,0.304

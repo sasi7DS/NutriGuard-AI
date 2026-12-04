@@ -1,0 +1,6 @@
+form,candidates,target,enough,rule
+tablets,7953,600,True,all eligible labels
+powders,10774,600,True,all eligible labels
+liquids,677,600,True,all eligible labels
+softgels,926,600,True,all eligible labels
+gummies,2574,600,True,all eligible labels

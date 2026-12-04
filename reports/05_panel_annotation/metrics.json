@@ -1,0 +1,15 @@
+{
+  "images_chosen": 300,
+  "images_used": 300,
+  "boxes": 312,
+  "no_panel_images": 0,
+  "multi_box_images": 11,
+  "median_box_share": 0.1749,
+  "images_with_problem": 0,
+  "export_file": "panels_final_2026-11-09.zip",
+  "per_split": {
+    "train": 200,
+    "val": 50,
+    "test": 50
+  }
+}

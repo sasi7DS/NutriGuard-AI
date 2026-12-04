@@ -1,0 +1,17 @@
+{
+  "labels": 150,
+  "true_rows": 1633,
+  "ocr_cache": "ocr_native",
+  "item_f1": 0.5825,
+  "item_f1_ci": [
+    0.5137,
+    0.64
+  ],
+  "item_recall": 0.5113,
+  "item_precision": 0.6767,
+  "amount_recall": 0.6736,
+  "median_ocr_seconds": 37.025,
+  "m3_pass_mark_f1": 0.6325,
+  "crop_rules_item_f1": 0.6748,
+  "m3_pass_mark_f1_crop": 0.7248
+}

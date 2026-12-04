@@ -1,0 +1,6 @@
+form,labels,unique_ids,brands,with_pdf,with_any_amount,median_ingredients,on_market,off_market
+tablets,17921,17921,1365,4045,17859,8.0,8656,9265
+powders,27716,27716,1996,10487,27334,9.0,16776,10940
+liquids,780,780,175,216,757,6.0,464,316
+softgels,3521,3521,458,854,3514,8.0,1533,1988
+gummies,4331,4331,598,2177,4323,10.0,2805,1526

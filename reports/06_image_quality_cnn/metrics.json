@@ -1,0 +1,14 @@
+{
+  "threshold": 0.34,
+  "epochs_run": 17,
+  "test_recall_not_usable": 1.0,
+  "test_precision": 0.996,
+  "test_f1": 0.998,
+  "test_roc_auc": 1.0,
+  "baseline_recall": 1.0,
+  "baseline_precision": 0.5,
+  "pass_recall": true,
+  "pass_precision": true,
+  "real_test_images_flagged_share": 0.0044444444444444444,
+  "parameters": 293841
+}

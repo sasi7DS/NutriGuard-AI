@@ -1,0 +1,4 @@
+model,threshold,recall_not_usable,recall_ci,precision,precision_ci,f1,roc_auc
+CNN (M1),0.34,1.0,1.000-1.000,0.996,0.989-1.000,0.998,1.0
+"Classical rules (sharpness, brightness, contrast)",0.05,1.0,1.000-1.000,0.5,0.500-0.500,0.667,0.828
+Accept every photo,0.5,0.0,0.000-0.000,0.0,0.000-0.000,0.0,0.5

@@ -1,0 +1,6 @@
+table,rows,holds
+products,3000,catalogue products (NIH labels)
+ingredients,38408,their ingredient rows
+extractions,11,analysed photos
+extraction_items,84,items read from them
+reviews,0,review decisions

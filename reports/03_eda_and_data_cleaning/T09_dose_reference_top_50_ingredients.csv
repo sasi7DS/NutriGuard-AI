@@ -1,0 +1,51 @@
+name_std,dim,n,p5,p50,p95,min,max,std_unit,category
+calories,kcal,8388,5.0,20.0,160.0,0.001,1630.0,kcal,other
+carbohydrate,mass,6859,1000.0,4000.0,16000.0,0.3,305000.0,mg,sugar
+sugar,mass,5550,1000.0,3000.0,8000.0,1.0,83000.0,mg,sugar
+calcium,mass,4948,11.0,132.0,1000.0,0.03,42000.0,mg,mineral
+vitamin c,mass,4590,7.0,100.0,1000.0,0.01,50000.0,mg,vitamin
+sodium,mass,4567,5.0,45.0,370.0,0.005,385000.0,mg,mineral
+folate,mass,3564,0.05,0.4,1.0,0.000103,800.0,mg,vitamin
+vitamin b6,mass,3501,0.5,4.6,75.0,0.0002,1700.0,mg,vitamin
+magnesium,mass,3454,7.895000000000001,100.0,500.0,0.04,7000.0,mg,mineral
+vitamin b12,mass,3452,0.0012,0.015,1.0,3e-05,1000.0,mg,vitamin
+zinc,mass,3313,1.0,9.0,30.0,0.0055,15000.0,mg,mineral
+potassium,mass,3309,10.0,100.0,511.1999999999998,0.0028,745000.0,mg,mineral
+protein,mass,2872,1000.0,17000.0,38000.0,1.0,88000.0,mg,protein
+fiber,mass,2570,970.0,2000.0,7000.0,2.0,22000.0,mg,fiber
+niacin,mass,2549,2.0,20.0,100.0,0.008,1000.0,mg,vitamin
+fat,mass,2332,500.0,2000.0,7000.0,0.05,27000.0,mg,fat
+biotin,mass,2310,0.015,0.15,3.0,0.0002,2500.0,mg,vitamin
+iron,mass,2236,0.3,4.5,32.0,0.009000000000000001,5300.0,mg,mineral
+riboflavin,mass,2176,0.2,3.4,60.0,0.0006,400.0,mg,vitamin
+thiamin,mass,2137,0.2,3.68,80.0,0.0045000000000000005,36000.0,mg,vitamin
+manganese,mass,1985,0.2,2.0,10.0,0.0001,700.0,mg,mineral
+iodine,mass,1932,0.02,0.15,0.225,0.0015,150.0,mg,mineral
+selenium,mass,1892,0.007,0.05,0.2,0.00025,225.0,mg,mineral
+chromium,mass,1853,0.01,0.1,0.225,0.0002,200.0,mg,mineral
+pantothenic acid,mass,1769,1.5,15.0,200.0,0.0068,1500.0,mg,vitamin
+copper,mass,1760,0.05,1.0,2.0,0.0002,400.0,mg,mineral
+vitamin d,IU,1749,80.0,400.0,2000.0,1.25,50000.0,IU,vitamin
+vitamin a,IU,1641,137.0,3313.0,15000.0,0.15,100000.0,IU,vitamin
+vitamin d,mass,1587,0.001875,0.02,0.075,0.0001,10000.0,mg,vitamin
+vitamin e,IU,1547,6.0,30.0,400.0,0.22,1000.0,IU,vitamin
+vitamin e,mass,1418,2.5,15.0,134.0,0.0045000000000000005,600.0,mg,vitamin
+vitamin a,mass,1319,0.06,0.75,4.5,0.0075,6000.0,mg,vitamin
+saturated fat,mass,1304,300.0,1000.0,6000.0,0.2,20000.0,mg,fat
+choline,mass,1265,0.03,40.0,400.0,0.005,2000.0,mg,vitamin
+vitamin k,mass,1247,0.01,0.06,0.18,0.001,200.0,mg,vitamin
+proprietary blend,mass,1199,31.80000000000001,1000.0,11579.999999999927,1.0,4545000.0,mg,blend
+molybdenum,mass,1190,0.007,0.05,0.15,0.001,75.0,mg,mineral
+inositol,mass,1137,0.01,25.0,500.0,0.0025,500000.0,mg,non-nutrient/non-botanical
+cholesterol,mass,1118,5.0,30.0,90.74999999999932,0.0002,50000.0,mg,fat
+phosphorus,mass,1114,20.0,86.5,490.0,0.06,1100.0,mg,mineral
+boron,mass,899,0.05,1.0,5.0,0.00025,500.0,mg,mineral
+vitamin b5,mass,737,1.0,10.0,100.0,0.002,1000.0,mg,vitamin
+saccharomyces cerevisiae,mass,691,4.0,40.0,1424.5,0.002,6114.0,mg,other
+flavonoid,mass,652,5.0,50.0,400.0,0.2,1000.0,mg,non-nutrient/non-botanical
+vitamin b9,mass,602,0.05,0.4,1.333,0.01,668.0,mg,vitamin
+caffeine,mass,514,24.0,135.0,350.0,0.6,450.0,mg,non-nutrient/non-botanical
+paba,mass,499,0.4,25.0,100.0,0.01,500.0,mg,non-nutrient/non-botanical
+glutamine,mass,452,47.2,1500.0,5000.0,1.5,17900.0,mg,amino acid
+lutein,mass,443,0.07750000000000003,1.0,20.0,0.01,775.0,mg,non-nutrient/non-botanical
+green tea,mass,414,10.0,92.5,1000.0,0.5,5000.0,mg,botanical

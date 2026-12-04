@@ -1,0 +1,22 @@
+{
+  "labels": 150,
+  "true_rows": 1633,
+  "ocr_cache": "ocr_native",
+  "item_f1": 0.5825,
+  "item_f1_ci": [
+    0.5137,
+    0.64
+  ],
+  "item_recall": 0.5113,
+  "item_precision": 0.6767,
+  "amount_recall": 0.6736,
+  "median_ocr_seconds": 37.025,
+  "m3_pass_mark_f1": 0.6325,
+  "per_form_f1": {
+    "tablets": 0.596,
+    "powders": 0.409,
+    "liquids": 0.725,
+    "softgels": 0.531,
+    "gummies": 0.644
+  }
+}

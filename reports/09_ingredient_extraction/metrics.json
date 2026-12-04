@@ -1,0 +1,45 @@
+{
+  "pass_mark_f1": 0.7248,
+  "passed": true,
+  "best_epoch": 10,
+  "epochs_run": 15,
+  "val_entity_f1": 0.9281,
+  "parameters": 627436,
+  "baseline150_f1": {
+    "Rules (crop)": 0.675,
+    "Logistic regression": 0.695,
+    "BiLSTM (M3)": 0.725
+  },
+  "test450_f1": {
+    "Rules (crop)": 0.664,
+    "Logistic regression": 0.685,
+    "BiLSTM (M3)": 0.716
+  },
+  "paired_difference": [
+    {
+      "labels": "150 baseline labels",
+      "f1_difference_bilstm_minus_rules": 0.051,
+      "ci_low": 0.035,
+      "ci_high": 0.066,
+      "significant": true
+    },
+    {
+      "labels": "all 450 test labels",
+      "f1_difference_bilstm_minus_rules": 0.052,
+      "ci_low": 0.042,
+      "ci_high": 0.062,
+      "significant": true
+    }
+  ],
+  "per_form_gain": {
+    "tablets": 0.014,
+    "powders": 0.033,
+    "liquids": 0.009,
+    "softgels": 0.125,
+    "gummies": 0.085
+  },
+  "token_entity_f1": {
+    "BiLSTM (M3)": 0.956,
+    "Logistic regression": 0.861
+  }
+}

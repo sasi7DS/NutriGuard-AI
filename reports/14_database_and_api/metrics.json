@@ -1,0 +1,22 @@
+{
+  "database": "postgresql://ep-noisy-tooth-b3bieh0g-pooler.c-4.ap-southeast-1.aws.neon.tech",
+  "tables": {
+    "products": 3000,
+    "ingredients": 38408,
+    "extractions": 36,
+    "extraction_items": 291,
+    "reviews": 1
+  },
+  "photos_tested": 25,
+  "status_counts": {
+    "done": 25
+  },
+  "median_seconds_per_label": 27.81,
+  "p95_seconds_per_label": 84.28399999999993,
+  "ocr_share_of_time": 0.976,
+  "pass_seconds_per_label": false,
+  "item_agreement_with_step11": 1.0,
+  "review_agreement_with_step11": 1.0,
+  "endpoints_ok": true,
+  "tests_passed": true
+}

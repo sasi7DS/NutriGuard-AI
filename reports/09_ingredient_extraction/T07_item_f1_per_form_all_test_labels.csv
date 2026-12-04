@@ -1,0 +1,6 @@
+form,Rules (crop),Logistic regression,BiLSTM (M3),gain_vs_rules
+tablets,0.621,0.594,0.635,0.014
+powders,0.555,0.583,0.588,0.033
+liquids,0.75,0.708,0.759,0.009
+softgels,0.671,0.763,0.796,0.125
+gummies,0.704,0.759,0.789,0.085

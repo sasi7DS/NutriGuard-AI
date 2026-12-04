@@ -1,0 +1,24 @@
+{
+  "candidate_rule": "all eligible labels",
+  "trial_success_with_pdf_name": 1.0,
+  "trial_success_without_pdf_name": 1.0,
+  "images_per_form": {
+    "tablets": 600,
+    "powders": 600,
+    "liquids": 600,
+    "softgels": 600,
+    "gummies": 600
+  },
+  "broken_images": 0,
+  "download_success_rate": 1.0,
+  "median_seconds_per_image": 4.87,
+  "truth_audit": {
+    "rows_checked": 457.0,
+    "labels_checked": 50.0,
+    "record_accuracy": 0.9934,
+    "margin_95": 0.0074,
+    "name_error_rate": 0.0066,
+    "amount_error_rate": 0.0,
+    "unit_error_rate": 0.0
+  }
+}

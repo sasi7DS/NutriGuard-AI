@@ -1,0 +1,6 @@
+form,ok,failed,temporary,success_rate,median_seconds
+tablets,600,0,0,1.0,5.78
+powders,600,0,0,1.0,5.07
+liquids,600,0,0,1.0,3.34
+softgels,600,0,0,1.0,5.18
+gummies,600,0,0,1.0,5.48

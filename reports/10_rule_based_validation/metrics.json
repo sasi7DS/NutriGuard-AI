@@ -1,0 +1,14 @@
+{
+  "items_val": 3267,
+  "items_test": 3319,
+  "wrong_share_test": 0.13799337149743898,
+  "rules_recall_of_wrong_test": 0.655,
+  "rules_review_rate_test": 0.235,
+  "mandatory_recall_of_wrong_test": 0.524,
+  "mandatory_review_rate_test": 0.141,
+  "planted_mg_mcg_caught": 0.98,
+  "pass_planted": true,
+  "false_alarm_on_correct": 0.182,
+  "above_ul_items_test": 46,
+  "far_above_ul_items_test": 4
+}

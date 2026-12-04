@@ -1,0 +1,6 @@
+form,labels,rows,rows_with_amount,nested_rows,blend_rows,less_than_rows,multi_serving_rows,pct_with_amount
+tablets,600,9167,6251,3379,460,56,78,68.2
+powders,600,7560,5390,3260,446,62,598,71.3
+liquids,600,8825,4446,4583,557,34,344,50.4
+softgels,600,5903,4952,1995,279,92,47,83.9
+gummies,600,6953,6303,2016,92,43,399,90.7

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NutriGuard AI · Demo</title>
+<style>
+  :root { --ink:#1d2433; --muted:#5c667a; --line:#e3e6ec; --bg:#f6f7f9; --card:#fff; --accent:#2a78d6;
+          --ok:#1f7a4d; --okbg:#e7f5ee; --warn:#9a5b00; --warnbg:#fff4e0; --bad:#b42318; --badbg:#fdecea; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#14213d; color:#fff; padding:18px 24px; }
+  header h1 { margin:0; font-size:20px; letter-spacing:.2px; }
+  header p { margin:2px 0 0; color:#c9d3e6; font-size:13px; }
+  main { max-width:1180px; margin:0 auto; padding:20px 16px 40px; display:grid; grid-template-columns:330px 1fr; gap:18px; }
+  @media (max-width:860px){ main { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  label { display:block; font-size:13px; color:var(--muted); margin:10px 0 4px; }
+  select, input[type=file], input[type=text], input[type=number] { width:100%; padding:8px; border:1px solid var(--line); border-radius:6px; font:inherit; background:#fff; }
+  .row { display:flex; gap:8px; align-items:center; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:9px 14px; font:inherit; cursor:pointer; }
+  button.secondary { background:#fff; color:var(--accent); border:1px solid var(--accent); }
+  button:disabled { opacity:.5; cursor:wait; }
+  #preview { width:100%; margin-top:10px; border-radius:6px; border:1px solid var(--line); display:none; }
+  .status { font-size:13px; color:var(--muted); margin-top:10px; min-height:20px; }
+  .pill { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; font-weight:600; }
+  .pill.ok { background:var(--okbg); color:var(--ok); } .pill.warn { background:var(--warnbg); color:var(--warn); } .pill.bad { background:var(--badbg); color:var(--bad); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .summary { background:#f3f7fd; border-left:3px solid var(--accent); padding:10px 12px; border-radius:4px; }
+  .meta { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--muted); margin:8px 0 14px; }
+  .meta b { color:var(--ink); }
+  .sim li { margin:3px 0; } .small { font-size:12px; color:var(--muted); }
+  .tabs { display:flex; gap:6px; margin-bottom:12px; }
+  .tabs button { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .hidden { display:none; }
+  .disclaimer { font-size:12px; color:var(--muted); margin-top:16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>NutriGuard AI</h1>
+  <p>Supplement label photo → checked ingredients, review queue, summary and similar products. Not medical advice.</p>
+</header>
+<main>
+  <section>
+    <div class="card">
+      <h2>1. Analyse a label photo</h2>
+      <form id="f">
+        <label for="file">Photo of the label (JPG or PNG)</label>
+        <input id="file" type="file" accept="image/*" required>
+        <img id="preview" alt="Selected label photo">
+        <label for="form">Product form</label>
+        <select id="form"><option>tablets</option><option>powders</option><option>liquids</option><option>softgels</option><option>gummies</option></select>
+        <label for="simform">Similar products</label>
+        <select id="simform">
+          <option value="same">Same form (default)</option>
+          <option value="other">Other forms only (e.g. out of stock)</option>
+          <option value="any">Any form</option>
+        </select>
+        <label class="row" style="color:var(--ink)"><input id="llm" type="checkbox" style="width:auto"> Summary by the local LLM (needs Ollama)</label>
+        <div style="margin-top:12px"><button id="go" type="submit">Analyse</button></div>
+      </form>
+      <div class="status" id="st"></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h2>System</h2>
+      <div id="health" class="small">checking…</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="tabs">
+      <button id="t1" class="on" type="button">Report</button>
+      <button id="t2" type="button">Review queue</button>
+    </div>
+    <div id="report"><p class="small">Upload a photo to see its report here. Analysis takes about 15 to 30 seconds on a laptop CPU (most of it is OCR).</p></div>
+    <div id="queue" class="hidden"></div>
+    <p class="disclaimer">NutriGuard reads labels and checks them; it does not say what anyone should take.</p>
+  </section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num = v => v === null || v === undefined ? "–" : (Math.round(v * 1000) / 1000).toString();
+
+async function health() {
+  try {
+    const h = await (await fetch("/health")).json();
+    $("#health").innerHTML = `Database: <b>${esc(h.database)}</b> ${h.database_ok === true ? '<span class="pill ok">ok</span>' : '<span class="pill bad">error</span>'}<br>
+      Models: ${h.ml_enabled ? (h.models_loaded.length ? `<span class="pill ok">${h.models_loaded.length} loaded</span>` : '<span class="pill warn">load on first photo</span>') : '<span class="pill warn">off</span>'}<br>
+      Local LLM: ${h.local_llm_available ? '<span class="pill ok">available</span>' : '<span class="pill warn">not running (template summary)</span>'}`;
+  } catch { $("#health").textContent = "API not reachable."; }
+}
+
+$("#file").addEventListener("change", e => {
+  const f = e.target.files[0]; if (!f) return;
+  const img = $("#preview"); img.src = URL.createObjectURL(f); img.style.display = "block";
+});
+
+function badge(it) {
+  if (it.status === "approved") return '<span class="pill ok">approved</span>';
+  if (it.status === "corrected") return '<span class="pill ok">corrected</span>';
+  if (!it.review) return '<span class="pill ok">looks right</span>';
+  return it.mandatory_review ? '<span class="pill bad">check (rule)</span>' : '<span class="pill warn">check</span>';
+}
+
+function renderReport(r) {
+  if (r.status !== "done") {
+    $("#report").innerHTML = `<h2>${r.status === "rejected_quality" ? "Photo not usable" : "Nothing read"}</h2><div class="summary">${esc(r.summary)}</div>
+      <div class="meta"><span>P(not usable) <b>${num(r.p_not_usable)}</b></span><span>Time <b>${num(r.seconds)} s</b></span></div>`;
+    return;
+  }
+  const rows = r.items.map(it => `<tr><td>${esc(it.name)}${it.name_std && it.name_std !== it.name.toLowerCase() ? `<div class="small">${esc(it.name_std)}</div>` : ""}</td>
+      <td class="num">${it.operator === "<" ? "&lt; " : ""}${num(it.amount)} ${esc(it.unit)}</td>
+      <td>${badge(it)}${it.rule_flags ? `<div class="small">${esc(it.rule_flags)}</div>` : ""}</td>
+      <td class="num">${num(it.p_wrong)}</td></tr>`).join("");
+  const sim = r.similar.map(p => `<li><a href="/products/${esc(p.product_id)}" target="_blank">${esc(p.name)}</a> <span class="small">· ${esc(p.brand)} · ${esc(p.form)}</span></li>`).join("") || "<li class='small'>No similar products found.</li>";
+  const t = Object.entries(r.timings).map(([k, v]) => `${k} ${num(v)} s`).join(" · ");
+  $("#report").innerHTML = `
+    <h2>Report #${r.extraction_id} · ${esc(r.filename)}</h2>
+    <div class="meta"><span>Form <b>${esc(r.form)}</b></span><span>Items <b>${r.n_items}</b></span><span>To check <b>${r.n_review}</b></span><span>Time <b>${num(r.seconds)} s</b></span></div>
+    <div class="summary">${esc(r.summary)} <span class="small">(${esc(r.summary_source)})</span></div>
+    <h2 style="margin-top:16px">Ingredients read</h2>
+    <table><thead><tr><th>Ingredient</th><th class="num">Amount</th><th>Decision</th><th class="num">P(wrong)</th></tr></thead><tbody>${rows}</tbody></table>
+    <h2 style="margin-top:16px">Similar products</h2><ul class="sim">${sim}</ul>
+    <p class="small">${t}</p>`;
+}
+
+$("#f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = $("#file").files[0]; if (!f) return;
+  const fd = new FormData();
+  fd.append("file", f); fd.append("form", $("#form").value);
+  fd.append("use_llm", $("#llm").checked); fd.append("similar_form", $("#simform").value);
+  $("#go").disabled = true; $("#st").textContent = "Analysing… (quality → panel → OCR → tagger → checks)";
+  try {
+    const res = await fetch("/analyze", { method: "POST", body: fd });
+    const r = await res.json();
+    if (!res.ok) throw new Error(r.detail || res.statusText);
+    $("#st").textContent = "Done."; show("report"); renderReport(r); health();
+  } catch (err) { $("#st").textContent = "Error: " + err.message; }
+  finally { $("#go").disabled = false; }
+});
+
+async function loadQueue() {
+  const q = await (await fetch("/reviews/pending?limit=30")).json();
+  const rows = q.items.map(i => `<tr id="q${i.item_id}"><td>${esc(i.name)}<div class="small">${esc(i.line)}</div></td>
+     <td class="num">${num(i.amount)} ${esc(i.unit)}</td><td class="small">${esc(i.rule_flags || "low confidence")}</td><td class="num">${num(i.p_wrong)}</td>
+     <td><div class="row"><button class="secondary" onclick="decide(${i.item_id},'approve')">Approve</button>
+     <input type="number" step="any" placeholder="amount" id="a${i.item_id}" style="width:90px">
+     <button onclick="decide(${i.item_id},'correct')">Correct</button></div></td></tr>`).join("");
+  $("#queue").innerHTML = `<h2>Review queue · ${q.total_pending} waiting</h2><p class="small">Most likely wrong first. Approve the value as read, or type the right amount and press Correct.</p>
+    <table><thead><tr><th>Item</th><th class="num">Read</th><th>Why</th><th class="num">P(wrong)</th><th></th></tr></thead><tbody>${rows || "<tr><td colspan=5 class='small'>Nothing to review.</td></tr>"}</tbody></table>`;
+}
+
+async function decide(id, d) {
+  const body = { item_id: id, decision: d, reviewer: "demo" };
+  if (d === "correct") {
+    const v = parseFloat($("#a" + id).value);
+    if (isNaN(v)) { alert("Type the correct amount first."); return; }
+    body.corrected_amount = v;
+  }
+  const res = await fetch("/reviews", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  if (res.ok) loadQueue(); else alert((await res.json()).detail);
+}
+
+function show(which) {
+  $("#report").classList.toggle("hidden", which !== "report"); $("#queue").classList.toggle("hidden", which !== "queue");
+  $("#t1").classList.toggle("on", which === "report"); $("#t2").classList.toggle("on", which === "queue");
+  if (which === "queue") loadQueue();
+}
+$("#t1").onclick = () => show("report"); $("#t2").onclick = () => show("queue");
+health();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+objective,component,criterion,target,result,ci,note,met
+O1,M1 quality CNN,Recall of 'not usable' photos,0.95,1.0,,"precision 0.996 (guardrail >= 0.8); synthetic damage, real phone photos not tested",met
+O2,M2 YOLOv8n panel detector,Mean IoU of the panel box,0.8,0.82,0.747-0.880,whole image baseline 0.185; mAP50 0.951; interval reaches below 0.80 (50 test images),met
+O3,OCR (EasyOCR on crops),Amount recall,0.85,0.769,0.697-0.828,small print and low-contrast panels; liquids 0.877 pass; the biggest bottleneck,not met
+O4,M3 BiLSTM tagger,Item F1 >= rules baseline + 0.05 (150 labels),0.7248,0.725,,"met by 0.0002; on all 450 test labels +0.052 [0.042, 0.062] vs rules: significant",met
+O5,Rules,Planted mg/mcg errors caught,0.95,0.98,,false alarms on correct items 0.182,met
+O6,M5 LightGBM review gate,Recall of wrong values (with review rate <= 25%),0.9,0.939,0.906-0.966,recall met but at review rate 0.635 (> 0.25); at 25% review recall 0.725; cheaper than rules at every miss cost,not met
+O7,M4 recommender,Precision@5 above the cosine baseline,0.756,0.758,,"hybrid +0.002 [-0.013, 0.019]: not significant; the autoencoder is better on product type (+0.071) but not on the headline ingredient",not met
+O8,Gen AI summary (LLM alone),Faithfulness,0.95,0.9,0.826-0.945,fresh sample B; about half the blocks were over-strict guardrails; what users see is 100% faithful (template fallback),not met
+O8,Gen AI summary (system shown),Faithfulness of what users see,0.95,1.0,,guardrails + template fallback; no advice 1.00,met
+O9,API,Seconds per label (CPU),10.0,27.81,,OCR is 98% of the time; all endpoints and tests pass; API = Step 11 results 100%,not met

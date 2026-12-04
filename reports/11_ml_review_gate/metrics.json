@@ -1,0 +1,36 @@
+{
+  "test_roc_auc": 0.886238130924998,
+  "test_average_precision": 0.6955347013256252,
+  "threshold_cost_optimal": 0.05,
+  "cost_optimal": {
+    "policy": "M5 LightGBM + mandatory (cost-optimal)",
+    "recall_of_wrong": 0.939,
+    "review_rate": 0.635,
+    "precision": 0.204,
+    "missed_wrong": 28.0,
+    "cost_per_item": 0.804,
+    "recall_ci": "0.906-0.966",
+    "review_rate_ci": "0.605-0.666",
+    "cost_vs_no_review": 0.709
+  },
+  "review_cap_25": {
+    "policy": "M5 LightGBM + mandatory (review cap 25%)",
+    "recall_of_wrong": 0.725,
+    "review_rate": 0.214,
+    "precision": 0.468,
+    "missed_wrong": 126.0,
+    "cost_per_item": 0.973,
+    "recall_ci": "0.657-0.787",
+    "review_rate_ci": "0.190-0.241",
+    "cost_vs_no_review": 0.647
+  },
+  "pass_recall_and_review": false,
+  "rules_cost_per_item": 1.187,
+  "top_features": [
+    "min_tag_prob",
+    "unit_prob",
+    "above_p95",
+    "crop",
+    "line_no"
+  ]
+}

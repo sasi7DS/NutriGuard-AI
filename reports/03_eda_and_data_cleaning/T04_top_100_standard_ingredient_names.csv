@@ -1,0 +1,101 @@
+name_std,labels,raw_spellings,category
+calories,1564,5,other
+carbohydrate,1310,7,sugar
+sugar,977,10,sugar
+vitamin c,834,5,vitamin
+sodium,735,5,mineral
+vitamin d,697,4,vitamin
+vitamin b12,626,8,vitamin
+calcium,619,17,mineral
+vitamin e,614,41,vitamin
+fat,603,2,fat
+vitamin b6,589,11,vitamin
+zinc,569,7,mineral
+vitamin a,558,12,vitamin
+folate,488,6,vitamin
+magnesium,455,15,mineral
+protein,407,4,protein
+niacin,404,4,vitamin
+biotin,401,3,vitamin
+potassium,373,6,mineral
+fiber,357,9,fiber
+riboflavin,338,3,vitamin
+iodine,322,5,mineral
+thiamin,321,5,vitamin
+selenium,295,3,mineral
+pantothenic acid,295,3,vitamin
+iron,292,7,mineral
+chromium,290,9,mineral
+saturated fat,282,2,fat
+manganese,280,5,mineral
+cholesterol,265,2,fat
+dha,254,8,fatty acid
+copper,246,2,mineral
+ginger,219,34,botanical
+epa,211,4,fatty acid
+choline,203,5,vitamin
+inositol,201,4,non-nutrient/non-botanical
+grape,183,65,botanical
+pomegranate,179,28,botanical
+omega-3,177,18,fatty acid
+beet,175,29,botanical
+proprietary blend,171,6,blend
+trans fat,170,1,fat
+blueberry,165,40,botanical
+vitamin k,164,6,vitamin
+cranberry,160,38,botanical
+molybdenum,159,2,mineral
+green tea,157,36,botanical
+phosphorus,142,2,mineral
+boron,134,4,mineral
+fish oil,125,27,fat
+coenzyme q-10,125,20,non-nutrient/non-botanical
+broccoli,120,21,botanical
+vitamin b5,120,3,vitamin
+raspberry,115,18,botanical
+lutein,115,8,non-nutrient/non-botanical
+black pepper,115,21,botanical
+flavonoid,114,22,non-nutrient/non-botanical
+spinach,112,14,botanical
+strawberry,111,13,botanical
+turmeric,109,36,botanical
+carrot,108,20,botanical
+acai,106,31,botanical
+bilberry,105,23,botanical
+apple,97,23,botanical
+caffeine,96,14,non-nutrient/non-botanical
+european elder,93,42,botanical
+ashwagandha,89,31,botanical
+paba,85,8,non-nutrient/non-botanical
+bioperine complex,82,4,blend
+tomato,82,14,botanical
+bromelain,81,4,enzyme
+chlorella,80,18,other
+apple cider vinegar,80,7,botanical
+blue-green algae,79,18,bacteria
+leucine,78,5,amino acid
+tyrosine,78,3,amino acid
+kale,77,13,botanical
+lipase,75,2,enzyme
+lycopene,75,3,non-nutrient/non-botanical
+valine,75,3,amino acid
+vitamin b9,74,8,vitamin
+isoleucine,73,3,amino acid
+amylase,73,4,enzyme
+proteolytic enzymes,72,15,enzyme
+capsicum,71,30,botanical
+alfalfa,70,23,botanical
+quercetin,70,4,non-nutrient/non-botanical
+arginine,69,8,amino acid
+vanadium,68,4,mineral
+plum,66,12,botanical
+acerola,66,30,botanical
+glutamine,65,5,amino acid
+sugar alcohol,64,2,non-nutrient/non-botanical
+milk thistle,63,19,botanical
+lysine,63,5,amino acid
+silicon,63,7,mineral
+pineapple,63,10,botanical
+flaxseed oil,61,12,fat
+theanine,61,4,non-nutrient/non-botanical
+cellulase,60,1,enzyme

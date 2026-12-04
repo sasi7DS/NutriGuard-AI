@@ -1,0 +1,10 @@
+stage,count,share,share_of
+true rows with an amount (450 test labels),4503,1.0,
+read correctly,2861,0.635,true rows
+missed (a person adds them),1642,0.365,true rows
+items produced,3319,0.737,true rows
+  of which wrong,458,0.138,items
+  wrong and caught (sent to review),430,0.939,wrong items
+  wrong and slipping through,28,0.008,items
+items sent to review,2107,0.635,items
+labels with nothing read,63,0.14,labels

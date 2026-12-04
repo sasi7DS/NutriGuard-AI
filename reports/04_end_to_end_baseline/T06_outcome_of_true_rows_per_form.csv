@@ -1,0 +1,6 @@
+form,correct,wrong_value,read_not_matched,not_read
+tablets,0.551,0.037,0.15,0.262
+powders,0.322,0.049,0.128,0.501
+liquids,0.703,0.049,0.06,0.188
+softgels,0.473,0.012,0.185,0.331
+gummies,0.545,0.039,0.116,0.3

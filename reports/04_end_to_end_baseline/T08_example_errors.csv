@@ -1,0 +1,21 @@
+dsld_id,form,ingredient,amount,unit_std,read_name,read_amount,read_unit,kind
+301832,gummies,Vitamin E,7.4,mg,Vitamin E (as D-Alpha Tocopheryl Acetate),14.0,mg,wrong value
+317123,gummies,Total Sugars,7.0,g,Total Sugars,2.0,g,wrong value
+317123,gummies,Added Sugars,7.0,g,Includes Added Sugars,2.0,g,wrong value
+317123,gummies,Magnesium,300.0,mg,Magnesium,100.0,mg,wrong value
+317123,gummies,Sodium,25.0,mg,Sodium,10.0,mg,wrong value
+293250,gummies,Iodine,150.0,mcg,lodine (as potassium iodide),750.0,mcg,wrong value
+277152,gummies,Vitamin E,18.0,mg,Vilamin E,78.0,mg,wrong value
+277152,gummies,Biotin,5000.0,mcg,Biotin,0.0,mcg,wrong value
+256045,gummies,Bacillus subtilis DE111,10.0,mg,"Bacillus subtilis (organic maltodextrin > 70%, DE1149)",1.0,CFU,wrong value
+203603,gummies,Vitamin E,19.0,mg,Vitamin E,79.0,mg,wrong value
+337001,gummies,,,,Includes,3.0,g,false alarm
+337001,gummies,,,,Total EPA & DHA (Meg-',100.0,mg,false alarm
+301832,gummies,,,,Includes,4.0,g,false alarm
+301832,gummies,,,,Vitamin E (as D-Alpha Tocopheryl Acetate),14.0,mg,false alarm
+301832,gummies,,,,Percent Daily Values are based on a,2000.0,kcal,false alarm
+1068,gummies,,,,Fispcoviancgovy sardine),1200.0,mg,false alarm
+333162,gummies,,,,KiDs,4.0,g,false alarm
+333162,gummies,,,,Do not exceed suggested serving size: If you have,2.0,g,false alarm
+317123,gummies,,,,Total Sugars,2.0,g,false alarm
+317123,gummies,,,,Includes Added Sugars,2.0,g,false alarm

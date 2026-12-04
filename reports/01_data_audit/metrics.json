@@ -1,0 +1,15 @@
+{
+  "labels_read": 54269,
+  "files_failed": 0,
+  "product_groups": 27053,
+  "labels_with_duplicates": 36803,
+  "form_mismatch": 6915,
+  "eligible_per_form": {
+    "tablets": 7953,
+    "powders": 10774,
+    "liquids": 677,
+    "softgels": 926,
+    "gummies": 2574
+  },
+  "sample_per_form": 600
+}

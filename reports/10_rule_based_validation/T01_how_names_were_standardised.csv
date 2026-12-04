@@ -1,0 +1,6 @@
+name_match,val,test
+exact,0.764,0.831
+none,0.13,0.088
+fuzzy,0.069,0.043
+contained,0.029,0.025
+ocr fix,0.008,0.013

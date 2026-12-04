@@ -1,0 +1,11 @@
+physical_state,tablets,powders,liquids,softgels,gummies,used_as_form
+Bar,0,12,0,0,1,not used
+Capsule,416,4747,172,330,22,not used
+Gummy or Jelly,16,494,2,36,4237,gummies
+Liquid,314,637,157,31,17,liquids
+Lozenge,17,27,0,4,0,not used
+Other (e.g. tea bag),214,558,28,305,12,not used
+Powder,112,18169,399,241,21,powders
+Softgel Capsule,159,215,9,2444,5,softgels
+Tablet or Pill,16663,2828,10,122,16,tablets
+Unknown,10,29,3,8,0,not used

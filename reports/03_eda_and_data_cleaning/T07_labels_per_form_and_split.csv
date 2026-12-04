@@ -1,0 +1,6 @@
+form,train,val,test,total,test_pct
+tablets,420,90,90,600,15.0
+powders,420,90,90,600,15.0
+liquids,420,90,90,600,15.0
+softgels,420,90,90,600,15.0
+gummies,420,90,90,600,15.0

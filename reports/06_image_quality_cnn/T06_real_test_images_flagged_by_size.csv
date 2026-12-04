@@ -1,0 +1,4 @@
+size_band,images,flagged,share_flagged
+< 1000 px,12,2,0.167
+1000-2000 px,151,0,0.0
+>= 2000 px,287,0,0.0

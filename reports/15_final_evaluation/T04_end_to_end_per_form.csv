@@ -1,0 +1,6 @@
+form,labels,read_correctly,missed,wrong_share_of_items,wrong_caught,slips_per_100_labels,review_rate
+tablets,90,0.552,0.448,0.174,0.989,1.1,0.756
+powders,90,0.486,0.514,0.241,0.993,1.1,0.748
+liquids,90,0.687,0.313,0.107,0.845,14.4,0.502
+softgels,90,0.752,0.248,0.116,0.959,3.3,0.667
+gummies,90,0.708,0.292,0.078,0.831,11.1,0.568

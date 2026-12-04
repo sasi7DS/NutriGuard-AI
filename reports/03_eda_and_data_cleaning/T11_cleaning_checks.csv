@@ -1,0 +1,8 @@
+check,value
+labels that failed to read (sample),0.0
+labels that failed to read (reference pool),0.0
+rows with an unrecognised unit,6.0
+rows with '<' kept,287.0
+nested rows (never added to their parent),15233.0
+brands in two splits,0.0
+test rows covered by the reference (%),95.4

@@ -1,0 +1,6 @@
+planted_error,items,caught_by_any_flag,caught_by_mandatory_flag,mix_up_flag
+x1000,2550,0.985,0.898,0.824
+/1000,2550,0.975,0.884,0.811
+x10,2550,0.589,0.178,0.098
+/10,2550,0.445,0.154,0.081
+none (unchanged),2550,0.182,0.087,0.013

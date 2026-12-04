@@ -1,0 +1,21 @@
+form,dsld_id,page_inches,saved_px,pdf_type,picture_px,picture_share_of_page,native_dpi,gain_vs_saved
+gummies,316028,13.9 x 5.9,2092 x 879,picture,2091 x 880,1.0,150,1.0
+gummies,273568,12.8 x 8.9,1919 x 1338,picture,921 x 642,1.0,72,0.48
+gummies,265905,3.8 x 1.7,569 x 248,picture,1139 x 495,1.0,300,2.0
+gummies,273134,7.3 x 3.4,1090 x 504,picture,2181 x 1008,1.0,300,2.0
+liquids,12574,3.9 x 1.8,581 x 273,picture,1162 x 545,1.0,300,2.0
+liquids,314051,16.7 x 7.2,2504 x 1077,picture,1202 x 517,1.0,72,0.48
+liquids,11860,3.8 x 1.8,575 x 271,picture,576 x 271,1.0,150,1.0
+liquids,63451,5.7 x 7.4,852 x 1104,picture,2273 x 2943,1.0,400,2.67
+powders,289082,5.0 x 2.2,752 x 335,picture,1506 x 672,1.0,300,2.0
+powders,291089,20.9 x 9.3,3138 x 1400,picture,1506 x 672,1.0,72,0.48
+powders,82872,12.2 x 3.2,1834 x 484,picture,3669 x 967,1.0,300,2.0
+powders,290133,20.9 x 9.3,3138 x 1400,picture,1506 x 672,1.0,72,0.48
+softgels,11075,6.5 x 2.2,971 x 333,picture,750 x 258,1.0,116,0.77
+softgels,57636,6.2 x 2.9,938 x 429,picture,2500 x 1142,1.0,400,2.67
+softgels,329414,27.1 x 15.3,4062 x 2294,picture,1950 x 1101,1.0,72,0.48
+softgels,55838,18.4 x 11.4,2767 x 1712,picture,5532 x 3423,1.0,300,2.0
+tablets,45711,3.2 x 1.2,485 x 181,picture,972 x 362,1.0,300,2.0
+tablets,42684,8.3 x 4.6,1244 x 694,picture,1924 x 1074,1.0,232,1.55
+tablets,218363,5.0 x 1.8,750 x 275,picture,2000 x 735,1.0,400,2.67
+tablets,54051,4.4 x 1.5,654 x 225,picture,1307 x 452,1.0,300,2.0

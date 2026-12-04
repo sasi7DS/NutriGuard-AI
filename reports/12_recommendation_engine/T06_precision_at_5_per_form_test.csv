@@ -1,0 +1,11 @@
+source,form,queries,with_headline,p5_headline_cosine,p5_type_cosine,p5_headline_m4,p5_type_m4
+clean,tablets,90,37,0.762,0.447,0.751,0.458
+clean,powders,90,40,0.74,0.531,0.745,0.549
+clean,liquids,90,31,0.503,0.516,0.523,0.538
+clean,softgels,90,34,0.847,0.66,0.829,0.653
+clean,gummies,90,48,0.862,0.52,0.875,0.513
+ocr,tablets,90,37,0.562,0.331,0.551,0.347
+ocr,powders,90,40,0.32,0.284,0.31,0.309
+ocr,liquids,90,31,0.413,0.38,0.432,0.389
+ocr,softgels,90,34,0.588,0.527,0.594,0.542
+ocr,gummies,90,48,0.688,0.413,0.7,0.416

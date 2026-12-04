@@ -1,0 +1,29 @@
+dsld_id,form,name,amount,unit_std,name_std,p_wrong,rule_flags,line,kind
+49385,softgels,Zinc,5.0,mg,zinc,0.04993005687787468,,Zinc (as monomethionine) 5 mg 33%,name misread / not an ingredient
+317123,gummies,Sodium,10.0,mg,sodium,0.04777654997287647,,Sodium 10 mg <1% 25 mg 1%,amount or unit wrong
+219315,liquids,Selenium,16.0,mcg,selenium,0.04735501113546673,,Selenium 16mcq 386,amount or unit wrong
+333770,gummies,Sodium,5.0,mg,sodium,0.04530532953268337,,Sodium 5 mg <1% 10 mg %,amount or unit wrong
+317123,gummies,Carbohydrate,4.0,g,carbohydrate,0.04456743009666716,,Total Carbohydrate 4 g 1%t 12 g 4%t,amount or unit wrong
+313372,gummies,Magnesium,85.0,mg,magnesium,0.04411664883975877,,Magnesium 85 mg 106% 170 mg 40%,amount or unit wrong
+47381,liquids,Organic Cranberry Powder,1000.0,mg,cranberry,0.04384346140891581,,"Organic Cranberry Powder 1,000 mg (Ig)",name misread / not an ingredient
+213810,liquids,Carbohydrate,6.0,g,carbohydrate,0.04380597170726113,,Total Carbohydrate 6 g 2%t 12g 4%t,amount or unit wrong
+333770,gummies,Dietary Fiber,1.0,g,fiber,0.04367956901956548,,Dietary Fiber 1g 7%tt 29 7%t,amount or unit wrong
+270103,gummies,Added Sugars,3.0,g,sugar,0.04329443698547647,,Includes Added Sugars_ 29 8%+ 3 g 6%t,amount or unit wrong
+258882,liquids,Bioflavonoids,12.0,mg,flavonoid,0.0430085138005463,,Bioflavonoids _(from Oranges) 12mg,amount or unit wrong
+213810,liquids,Dietary Fiber,5.0,g,fiber,0.041694785755225325,,Dietary Fiber 5 g 18%t 10 g 36%t,amount or unit wrong
+219315,liquids,Chromium,16.0,mcg,chromium,0.04160562866427108,,Chromium 16mcq 500,amount or unit wrong
+77770,liquids,Dietary Fiber,5.0,g,fiber,0.040859654366942326,,Dietary Fiber 5 g 20%t 10 g 40%t,amount or unit wrong
+51114,tablets,Carbohydrate,1.0,g,carbohydrate,0.04032368334908044,,Total Carbohydrate 1g % Bra,amount or unit wrong
+77770,liquids,Calories,10.0,kcal,calories,0.04024495641879663,,Calories 10 20,amount or unit wrong
+333888,gummies,Riboflavin,0.325,mg,riboflavin,0.03972995506068982,,"Riboflavin 0.325 mg 25% Cabbage; Tomato, Acai;",amount or unit wrong
+317123,gummies,Added Sugars,2.0,g,sugar,0.03845433512786336,,Includes Added Sugars 2 g 4%t 7 g 14%t,amount or unit wrong
+270534,softgels,Thyme Oil Extract,100.0,mg,thyme,0.03813394695853948,,Thyme Oil Extract (leaf) 100 mg **,name misread / not an ingredient
+213810,liquids,Calories,15.0,kcal,calories,0.037650956386396456,,Calories 15 25,amount or unit wrong
+77770,liquids,Carbohydrate,6.0,g,carbohydrate,0.03621213983372525,,Total Carbohydrate 6 g 2%t 12g 4%t,amount or unit wrong
+219475,liquids,Bioflavonoids,125.0,mg,flavonoid,0.03291173188948016,,Bioflavonoids (from Citrus) 125 mg,amount or unit wrong
+313372,gummies,Total Sugars,1.0,g,sugar,0.031368049362543816,,Total Sugars 1g 39,amount or unit wrong
+20601,powders,Sodium,45.0,mg,sodium,0.02676170277644172,,Sodium 45mg 6% 11%,amount or unit wrong
+328024,gummies,Added Sugars,2.0,g,sugar,0.02481014076519485,,Includes 2 g Added Sugars 29 0%,amount or unit wrong
+213645,softgels,MVitamin D,20.0,mcg,vitamin d,0.02431289861033513,,"MVitamin D (as cholecalciferol) 20 mcg 100% Pea; Cabbage, Cauliflower",amount or unit wrong
+240073,liquids,Iron,4.0,mg,iron,0.017091817822010056,,Iron 04 mg 0%,amount or unit wrong
+219322,liquids,Vitamin D,20.0,mcg,vitamin d,0.011021375729652881,,Vitamin D (Ergocalciferol) 20 mcg_ 100%,amount or unit wrong

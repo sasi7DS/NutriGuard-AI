@@ -1,0 +1,2 @@
+baseline,item_f1,f1_ci,item_recall,item_precision,amount_recall,m3_pass_mark
+rules on panel crops (150 baseline test labels),0.675,0.608-0.727,0.611,0.754,0.769,0.7248

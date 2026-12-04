@@ -1,0 +1,13 @@
+{
+  "conf_threshold": 0.25,
+  "epochs_run": 40,
+  "test_mean_iou": 0.82,
+  "test_iou_ci": "0.747-0.880",
+  "test_mAP50": 0.951,
+  "test_mAP50_95": 0.742,
+  "baseline_whole_image_iou": 0.185,
+  "pass_iou": true,
+  "labels_cropped": 3000,
+  "fallback_share": 0.029,
+  "median_crop_share": 0.2222
+}

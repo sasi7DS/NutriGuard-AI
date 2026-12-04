@@ -1,0 +1,22 @@
+{
+  "sample_labels": 3000,
+  "ingredient_rows": 38408,
+  "rows_with_amount_pct": 71.2,
+  "raw_names": 6476,
+  "standard_names": 2608,
+  "raw_unit_spellings": 57,
+  "standard_units": 36,
+  "split_labels": {
+    "train": 2100,
+    "val": 450,
+    "test": 450
+  },
+  "split_brands": {
+    "train": 705,
+    "val": 124,
+    "test": 148
+  },
+  "reference_pool_labels": 17651,
+  "reference_ingredients": 1128,
+  "test_rows_covered_by_reference_pct": 95.4
+}

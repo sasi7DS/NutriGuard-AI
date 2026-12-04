@@ -1,0 +1,26 @@
+query (photo read by OCR),form,headline,rank,recommended product,brand,contains_headline,same_nih_type
+Melatonin 3 mg Rapid Release,tablets,melatonin,1,Melatonin 1 mg,Klaire Labs,True,True
+Melatonin 3 mg Rapid Release,tablets,melatonin,2,Children's Sleep Chewable Tablet with Melatonin Natural Grape Flavor,Zarbee's,True,True
+Melatonin 3 mg Rapid Release,tablets,melatonin,3,Melatonin 10 mg Raspberry Flavor,Bluebonnet EarthSweet Chewables,True,True
+Melatonin 3 mg Rapid Release,tablets,melatonin,4,Melatonin 3 mg Raspberry Flavor,Bluebonnet EarthSweet Chewables,True,True
+Melatonin 3 mg Rapid Release,tablets,melatonin,5,3 a.m. Melatonin Lavender Vanilla,Natrol,True,True
+Magnesium Carbonate Powder 400 mg,powders,magnesium,1,Magtein Magnesium L-Threonate Powder,Nootropics Depot,True,True
+Magnesium Carbonate Powder 400 mg,powders,magnesium,2,Mag Relax,VitaCeutical Labs,True,True
+Magnesium Carbonate Powder 400 mg,powders,magnesium,3,CALM Watermelon Flavor,Natural Vitality,True,True
+Magnesium Carbonate Powder 400 mg,powders,magnesium,4,Magnesium Oxide,Geri-Care,True,True
+Magnesium Carbonate Powder 400 mg,powders,magnesium,5,Magnesium Citrate 160 mg Powder,KAL,True,True
+"Vitamin D3 1,000 IU (25 mcg) Berry Flavored",liquids,vitamin d,1,Adaptuit,TriVita,False,False
+"Vitamin D3 1,000 IU (25 mcg) Berry Flavored",liquids,vitamin d,2,Tuff Play,KidzPlay,False,False
+"Vitamin D3 1,000 IU (25 mcg) Berry Flavored",liquids,vitamin d,3,Lipid Ease,Adaptogen Research,False,False
+"Vitamin D3 1,000 IU (25 mcg) Berry Flavored",liquids,vitamin d,4,Magnesium Complex Liquid Natural Tart Berry Flavor,Genestra Brands,False,False
+"Vitamin D3 1,000 IU (25 mcg) Berry Flavored",liquids,vitamin d,5,Magnesium Glycinate 400 mg Tangy Berry Flavor,Country Life,False,False
+ProEPA 850 EPA/200 DHA Lemon,softgels,epa,1,Triglyceride Form Omega-3 2500 mg Lemon Flavored,HerbTonics,True,True
+ProEPA 850 EPA/200 DHA Lemon,softgels,epa,2,Amen Omega-3 1500 mg,Codeage,True,True
+ProEPA 850 EPA/200 DHA Lemon,softgels,epa,3,"Maximum Omega Minis 1,000 mg Natural Lemon Flavor",Carlson,True,True
+ProEPA 850 EPA/200 DHA Lemon,softgels,epa,4,Teen's Max Catch Minis,Carlson,True,True
+ProEPA 850 EPA/200 DHA Lemon,softgels,epa,5,Coast Omega-3 Natural Lemon Flavor,Coast Science,True,True
+Omega Surge High EPA,gummies,epa,1,Omega-3 Fruit Gummies for Adults,Coromega,True,True
+Omega Surge High EPA,gummies,epa,2,Extra Omega-3 with Vitamin D3 Juicy Orange & Lemon Flavor,CATALO,True,False
+Omega Surge High EPA,gummies,epa,3,Omega-3 with Vitamin D3 Gummies,Puritan's Pride,True,False
+Omega Surge High EPA,gummies,epa,4,Gummi Yummi Smart Kids Omega-3,21st Century,True,False
+Omega Surge High EPA,gummies,epa,5,Disney Omega-3 + Vitamin D3 Gummies,NatureSmart,True,True

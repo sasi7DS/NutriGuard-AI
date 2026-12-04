@@ -1,0 +1,21 @@
+dsld_id,form,name,name_std,amount,unit_std,ref_p5,ref_p50,ref_p95,rule_flags,is_wrong
+13918,liquids,sulfate,sulfur,1.0,mg,2.935,30.0,944.9499999999997,dose too low; possible mg/mcg mix-up,True
+13918,liquids,Potassium degidromolibdat,potassium,0.1,mg,10.0,100.0,511.1999999999998,dose too low; possible mg/mcg mix-up,True
+15042,liquids,soluble whole food complex,complex,500.0,mg,0.12,9.0,120.0,dose too high; possible mg/mcg mix-up,False
+15312,liquids,Biotin,biotin,5.0,mcg,0.015,0.15,3.0,dose too low; possible mg/mcg mix-up,False
+16093,tablets,BORON,boron,132.0,mg,0.05,1.0,5.0,dose too high; possible mg/mcg mix-up; above safe upper limit,True
+202589,powders,Vitamin Bi2,riboflavin,2.6,mcg,0.2,3.4,60.0,dose too low; possible mg/mcg mix-up,False
+202735,tablets,Vitamin B-6,vitamin b6,0.02,mg,0.5,4.6,75.0,dose too low; possible mg/mcg mix-up,False
+203603,gummies,Vitamin B1,thiamin,2.8,mcg,0.2,3.68,80.0,dose too low; possible mg/mcg mix-up,True
+11704,softgels,Vitamin D3,vitamin d,5000.0,IU,80.0,400.0,2000.0,dose too high; above safe upper limit,False
+13955,softgels,Foate,folate,5.0,g,0.05,0.4,1.0,dose too high; above safe upper limit; far above upper limit,True
+15042,liquids,soluble whole food complex,complex,500.0,mg,0.12,9.0,120.0,dose too high; possible mg/mcg mix-up,False
+15377,liquids,Sugars,sugar,19.0,g,1000.0,3000.0,8000.0,dose too high,False
+15377,liquids,Carbohydrate,carbohydrate,39.0,g,1000.0,4000.0,16000.0,dose too high,False
+15377,liquids,Sugars,sugar,49.0,g,1000.0,3000.0,8000.0,dose too high,True
+11704,softgels,Plant Based Sterol Esters,,100.0,mg,,,,ingredient not in reference,False
+12556,liquids,Teaspoon,,3.75,g,,,,ingredient not in reference,True
+12556,liquids,proprietary,,3500.0,mg,,,,ingredient not in reference,True
+12556,liquids,Lactosporee,,1.7,mg,,,,ingredient not in reference,False
+13251,tablets,volatile oils,,4.0,mg,,,,ingredient not in reference,True
+13290,liquids,Amityville,,11701.0,mg,,,,ingredient not in reference,True

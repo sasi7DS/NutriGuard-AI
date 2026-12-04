@@ -1,0 +1,4 @@
+split,lines,uncertain_left_out,lines_used,lines_with_ingredient,share_with_ingredient
+train,13162,1198,11964,3089,0.258
+val,10302,793,9509,2648,0.278
+test,11342,795,10547,2896,0.275
